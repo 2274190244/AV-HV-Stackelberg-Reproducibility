@@ -1,0 +1,7 @@
+Final executable release verification performed 2026-08-28:
+- Authoritative baseline test suite: 132 passed, 0 failed.
+- Corrected sensitivity/publication test suite: 169 passed, 0 failed.
+- Current publication/release contract tests: 7 passed, 0 failed.
+- Registered sensitivity executions represented by the approved outputs: 71.
+- Final release validator: PASS.
+The long-running 71-execution sensitivity simulation was not rerun during this release-layer update; the approved scientific outputs remain the reference results.

@@ -1,0 +1,17 @@
+{
+  "case_type": "mismatch_adverse_outcome",
+  "description": "Matched BU case where adverse execution mismatch changes a model-defined event or, if none, the policy.",
+  "reference_variant": "baseline",
+  "treatment_variant": "mismatch_adverse",
+  "run_ids": [
+    "SCN0002__efficiency_oriented__cautious__0.75__BU",
+    "SCN0002__efficiency_oriented__cautious__0.75__BU"
+  ],
+  "directory": "03_mismatch_adverse",
+  "reference_seed": 0,
+  "treatment_seed": 0,
+  "stable_run_keys": [
+    "SCN0002__efficiency_oriented__cautious__0.75__BU"
+  ],
+  "reextracted": true
+}

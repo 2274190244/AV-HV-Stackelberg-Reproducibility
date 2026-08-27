@@ -1,0 +1,20 @@
+{
+  "case_type": "noise_changes_action",
+  "status": "FOUND",
+  "description": "Observation-noise case selected where final action changes; if absent, metadata explicitly records no eligible case.",
+  "reference_variant": "baseline",
+  "treatment_variant": "observation_noise_100",
+  "seed": 1101,
+  "run_ids": [
+    "SCN0063__balanced__moderate__1.50__BU",
+    "SCN0063__balanced__moderate__1.50__BU"
+  ],
+  "eligible_count": 23,
+  "directory": "05_noise_action_change",
+  "reference_seed": 0,
+  "treatment_seed": 1101,
+  "stable_run_keys": [
+    "SCN0063__balanced__moderate__1.50__BU"
+  ],
+  "reextracted": true
+}

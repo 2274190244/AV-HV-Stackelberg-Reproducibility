@@ -1,0 +1,10 @@
+figure_id,stem,description,primary_source
+R1,figure_r1_primary_matched_effects,Primary matched effects with designed-scenario heterogeneity,Baseline matched_primary_pairs.csv
+R2,figure_r2_state_response_map,Initial-state map of BU-FB final-action changes,Baseline game_instances.csv + scenarios.csv
+R3,figure_r3_bu_learning_trajectories,"BU learning trajectories with median, IQR and numbers at risk",Baseline bu_belief_trajectories.csv
+R4,figure_r4_observation_noise,Interval-mean observation-noise seed distribution and median/IQR relative to a matched zero-noise control,core_conclusion_stability.csv
+R5,figure_r5_mismatch_effects,Planner-execution mismatch effects using baseline or matched adverse-mismatch references,core_conclusion_stability.csv
+R6,figure_r6_waiting_interaction,Waiting-dominance interaction and difference-in-differences,waiting_interaction_results.csv
+R7,figure_r7_belief_learning_robustness,Baseline-relative belief-learning robustness,belief_diagnostics_by_variant.csv + baseline learning table
+R8,figure_r8_design_robustness,Numerical and scenario-design robustness,numerical_and_bank_convergence.csv + core_conclusion_stability.csv
+R9,figure_r9_matched_case,Representative matched trajectory and belief trace,Baseline trajectories/decisions/beliefs for CASE02

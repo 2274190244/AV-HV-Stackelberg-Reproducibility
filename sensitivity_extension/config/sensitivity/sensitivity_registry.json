@@ -1,0 +1,1121 @@
+{
+  "baseline_reference": "data/baseline with config/frozen_config.json",
+  "created_utc": "2026-08-06T15:43:29.139357+00:00",
+  "design": {
+    "execution_count": 71,
+    "principle": "RQ-driven OFAT with two joint stress tests; full matched design and fixed stochastic seeds.",
+    "variant_count": 35
+  },
+  "registry_version": "1.0",
+  "variants": [
+    {
+      "config_overrides": {
+        "timing": {
+          "integration_step_s": 0.05
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "numerical",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Integration-grid convergence.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "integration_dt_005",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "num_dt_005"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "numerical",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Coverage-preserving smaller scenario bank.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_coverage_subset_250",
+        "count": 250,
+        "mode": "coverage_subset",
+        "scientific_values_source": "authoritative_baseline_exact_copy"
+      },
+      "semantic_label": "scenario_bank_250",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "bank_250_coverage"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "numerical",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Augmented scenario-bank size check.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "added_scientific_values_source": "lhs_seed_3031",
+        "augmentation_seed": 3031,
+        "bank_id": "baseline_augmented_1000",
+        "count": 1000,
+        "mode": "augment_baseline",
+        "original_count": 500,
+        "original_scientific_values_source": "authoritative_baseline_exact_copy"
+      },
+      "semantic_label": "scenario_bank_1000",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "bank_1000_augmented"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "scenario",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Matched remap to a narrower interaction range.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "matched_narrow_500",
+        "bounds": {
+          "closing_speed_initial_mps": [
+            -2.0,
+            2.0
+          ],
+          "safety_margin_initial_m": [
+            -10.0,
+            10.0
+          ],
+          "v_a_initial_mps": [
+            22.0,
+            30.0
+          ]
+        },
+        "count": 500,
+        "mode": "remap_baseline_units"
+      },
+      "semantic_label": "scenario_range_narrow",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "scenario_narrow"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "scenario",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Matched remap to a closing and lower-margin interaction range.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "matched_challenging_500",
+        "bounds": {
+          "closing_speed_initial_mps": [
+            0.0,
+            4.0
+          ],
+          "safety_margin_initial_m": [
+            -20.0,
+            5.0
+          ],
+          "v_a_initial_mps": [
+            22.0,
+            30.0
+          ]
+        },
+        "count": 500,
+        "mode": "remap_baseline_units"
+      },
+      "semantic_label": "scenario_range_challenging",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "scenario_challenging"
+    },
+    {
+      "config_overrides": {
+        "timing": {
+          "lateral_transition_s": 4.0
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "timing",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Shorter modelled transition exposure.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "transition_duration_4",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "transition_4s"
+    },
+    {
+      "config_overrides": {
+        "timing": {
+          "lateral_transition_s": 8.0
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "timing",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Longer modelled transition exposure.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "transition_duration_8",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "transition_8s"
+    },
+    {
+      "config_overrides": {
+        "timing": {
+          "decision_interval_s": 0.25,
+          "integration_step_s": 0.05
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "timing",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Higher-frequency replanning.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "decision_interval_025",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "decision_025s"
+    },
+    {
+      "config_overrides": {
+        "timing": {
+          "decision_interval_s": 1.0
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "timing",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Lower-frequency replanning.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "decision_interval_100",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "decision_100s"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "prior_anchor_state_id": "moderate__1.25",
+          "prior_probabilities": [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Non-informative joint prior.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "prior_uniform",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "prior_uniform"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "prior_anchor_state_id": "moderate__1.25",
+          "prior_probabilities": [
+            0.075,
+            0.075,
+            0.075,
+            0.075,
+            0.4,
+            0.075,
+            0.075,
+            0.075,
+            0.075
+          ]
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Weakly concentrated neutral prior.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "prior_neutral_concentration_040",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "prior_neutral_040"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "prior_anchor_state_id": "moderate__1.25",
+          "prior_probabilities": [
+            0.024999999999999994,
+            0.024999999999999994,
+            0.024999999999999994,
+            0.024999999999999994,
+            0.8,
+            0.024999999999999994,
+            0.024999999999999994,
+            0.024999999999999994,
+            0.024999999999999994
+          ]
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Strongly concentrated neutral prior.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "prior_neutral_concentration_080",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "prior_neutral_080"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "prior_anchor_state_id": "cautious__0.75",
+          "prior_probabilities": [
+            0.6,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Fixed cautious/short-delay prior anchor.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "prior_optimistic_anchor",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "prior_optimistic"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "prior_anchor_state_id": "aggressive__1.50",
+          "prior_probabilities": [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.6
+          ]
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Fixed aggressive/long-delay prior anchor.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "prior_pessimistic_anchor",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "prior_pessimistic"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "likelihood_scale_mps2": 0.25
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Sharper acceleration likelihood.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "likelihood_sigma_025",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "likelihood_025"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "likelihood_scale_mps2": 1.0
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "belief",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Flatter acceleration likelihood.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "likelihood_sigma_100",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "likelihood_10"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.9
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "safety",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Less conservative posterior safety screen.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "safety_threshold_090",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "safety_threshold_90"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.99
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "safety",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "More conservative posterior safety screen.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "safety_threshold_099",
+      "simulate_conditions": [
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "safety_threshold_99"
+    },
+    {
+      "config_overrides": {
+        "utility": {
+          "outside_exposure_safety_score": 0.9
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Reduced outside-exposure safety score.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "outside_exposure_score_090",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "noexposure_90"
+    },
+    {
+      "config_overrides": {
+        "utility": {
+          "outside_exposure_safety_score": 0.75
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Stronger diagnostic reduction in outside-exposure safety score.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "outside_exposure_score_075",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "noexposure_75"
+    },
+    {
+      "config_overrides": {
+        "av_profiles": {
+          "safety_oriented": {
+            "weights": {
+              "control_cost": 0.15,
+              "efficiency": 0.35,
+              "safety": 0.5
+            }
+          }
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "utility",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Safety-profile weight diagnostic.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "safety_profile_weight_050",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "av_safety_weight_50"
+    },
+    {
+      "config_overrides": {
+        "av_profiles": {
+          "safety_oriented": {
+            "weights": {
+              "control_cost": 0.15,
+              "efficiency": 0.29999999999999993,
+              "safety": 0.55
+            }
+          }
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "utility",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Safety-profile weight diagnostic.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "safety_profile_weight_055",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "av_safety_weight_55"
+    },
+    {
+      "config_overrides": {
+        "av_profiles": {
+          "safety_oriented": {
+            "weights": {
+              "control_cost": 0.15,
+              "efficiency": 0.19999999999999996,
+              "safety": 0.65
+            }
+          }
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "utility",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Safety-profile weight diagnostic.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "safety_profile_weight_065",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "av_safety_weight_65"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {
+        "hv_block_acceleration_mps2": 0.8,
+        "hv_yield_acceleration_mps2": -1.6
+      },
+      "execution_seeds": [
+        0
+      ],
+      "group": "mismatch",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Executed HV commands are twenty per cent weaker.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "mismatch_attenuated",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "mismatch_attenuated"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {
+        "hv_block_acceleration_mps2": 1.2,
+        "hv_yield_acceleration_mps2": -2.4
+      },
+      "execution_seeds": [
+        0
+      ],
+      "group": "mismatch",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Executed HV commands are twenty per cent stronger.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "mismatch_amplified",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "mismatch_amplified"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {
+        "hv_block_acceleration_mps2": 1.2,
+        "hv_yield_acceleration_mps2": -1.6
+      },
+      "execution_seeds": [
+        0
+      ],
+      "group": "mismatch",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Yield is weaker while blocking is stronger than planned.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "mismatch_adverse_asymmetric",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "mismatch_adverse"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.9
+        },
+        "utility": {
+          "outside_exposure_safety_score": 0.75
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "joint_waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Joint waiting-value and safety-screen stress test.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "waiting_joint_s075_t090",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "joint_wait_75_threshold_90"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.99
+        },
+        "utility": {
+          "outside_exposure_safety_score": 0.75
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "joint_waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Joint waiting-value and safety-screen stress test.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "waiting_joint_s075_t099",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "joint_wait_75_threshold_99"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.9
+        },
+        "utility": {
+          "outside_exposure_safety_score": 0.9
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "joint_waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Joint waiting-value and safety-screen stress test.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "waiting_joint_s090_t090",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "joint_wait_90_threshold_90"
+    },
+    {
+      "config_overrides": {
+        "belief": {
+          "safe_probability_threshold": 0.99
+        },
+        "utility": {
+          "outside_exposure_safety_score": 0.9
+        }
+      },
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "joint_waiting",
+      "observation_likelihood_mode": "baseline_sequence_sse",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Joint waiting-value and safety-screen stress test.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "waiting_joint_s090_t099",
+      "simulate_conditions": [
+        "CI",
+        "OL",
+        "FB",
+        "BU"
+      ],
+      "variant_id": "joint_wait_90_threshold_99"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        0
+      ],
+      "group": "observation",
+      "observation_likelihood_mode": "interval_mean",
+      "observation_noise_std_mps2": 0.0,
+      "purpose": "Zero-noise interval-mean observation control.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "observation_interval_mean_control",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "observation_interval_mean_control"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "group": "observation",
+      "observation_likelihood_mode": "interval_mean",
+      "observation_noise_std_mps2": 0.25,
+      "purpose": "Gaussian noise on the interval-mean acceleration observation.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "observation_noise_025",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "observation_noise_025"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "group": "observation",
+      "observation_likelihood_mode": "interval_mean",
+      "observation_noise_std_mps2": 0.5,
+      "purpose": "Gaussian noise on the interval-mean acceleration observation.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "observation_noise_050",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "observation_noise_050"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {},
+      "execution_seeds": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "group": "observation",
+      "observation_likelihood_mode": "interval_mean",
+      "observation_noise_std_mps2": 1.0,
+      "purpose": "Gaussian noise on the interval-mean acceleration observation.",
+      "reuse_reference": "baseline",
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "observation_noise_100",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "observation_noise_100"
+    },
+    {
+      "config_overrides": {},
+      "execution_model_overrides": {
+        "hv_block_acceleration_mps2": 1.2,
+        "hv_yield_acceleration_mps2": -1.6
+      },
+      "execution_seeds": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "group": "joint_robustness",
+      "observation_likelihood_mode": "interval_mean",
+      "observation_noise_std_mps2": 0.5,
+      "purpose": "Moderate interval-mean observation noise with adverse execution mismatch.",
+      "reuse_reference": {
+        "execution_seed": 0,
+        "variant_id": "mismatch_adverse"
+      },
+      "scenario_spec": {
+        "bank_id": "baseline_lhs_500_seed_2026_v1",
+        "count": 500,
+        "mode": "baseline_units"
+      },
+      "semantic_label": "observation_noise_050_plus_adverse_mismatch",
+      "simulate_conditions": [
+        "BU"
+      ],
+      "variant_id": "joint_noise050_mismatch_adverse"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+information_condition,run_count,any_run_prediction_error_pct,decision_count_mean,decision_count_median,decision_count_q25,decision_count_q75,decision_count_min,decision_count_max,fb_minus_ol_any_run_prediction_error_pp
+OL,13500,2.237037037037037,1.0,1.0,1.0,1.0,1,1,8.577777777777778
+FB,13500,10.814814814814815,5.304814814814815,6.0,6.0,6.0,1,6,8.577777777777778

@@ -1,0 +1,13 @@
+{
+  "master_seed": 20260806,
+  "seed_generation_rule": "Registry already specifies 10 fixed noise seeds (1101-1110); per the seed rule these are used verbatim and not regenerated. The master_seed 20260806 is recorded for traceability as the documented fallback (numpy.random.SeedSequence(20260806).spawn(10)).",
+  "noise_seeds": [1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110],
+  "noise_variants": [
+    "observation_noise_025",
+    "observation_noise_050",
+    "observation_noise_100",
+    "joint_noise050_mismatch_adverse"
+  ],
+  "seeds_per_noise_variant": 10,
+  "fixed_at": "before any execution started"
+}

@@ -1,0 +1,15 @@
+{
+  "case_type": "baseline_waiting",
+  "description": "Baseline BU final-deferral/waiting case.",
+  "reference_variant": "baseline",
+  "treatment_variant": "baseline",
+  "run_id": "SCN0001__safety_oriented__cautious__0.75__BU",
+  "full_integration_trajectory_stored_in_authoritative_baseline": true,
+  "directory": "01_baseline_waiting",
+  "reference_seed": 0,
+  "treatment_seed": 0,
+  "stable_run_keys": [
+    "SCN0001__safety_oriented__cautious__0.75__BU"
+  ],
+  "reextracted": true
+}

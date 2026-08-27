@@ -1,0 +1,35 @@
+variant_id,group,purpose,execution_count,observation_noise_std_mps2
+num_dt_005,numerical,Integration-grid convergence.,1,0.0
+bank_250_coverage,numerical,Coverage-preserving smaller scenario bank.,1,0.0
+bank_1000_augmented,numerical,Augmented scenario-bank size check.,1,0.0
+scenario_narrow,scenario,Matched remap to a narrower interaction range.,1,0.0
+scenario_challenging,scenario,Matched remap to a closing and lower-margin interaction range.,1,0.0
+transition_4s,timing,Shorter modelled transition exposure.,1,0.0
+transition_8s,timing,Longer modelled transition exposure.,1,0.0
+decision_025s,timing,Higher-frequency replanning.,1,0.0
+decision_100s,timing,Lower-frequency replanning.,1,0.0
+prior_uniform,belief,Non-informative joint prior.,1,0.0
+prior_neutral_040,belief,Weakly concentrated neutral prior.,1,0.0
+prior_neutral_080,belief,Strongly concentrated neutral prior.,1,0.0
+prior_optimistic,belief,Fixed cautious/short-delay prior anchor.,1,0.0
+prior_pessimistic,belief,Fixed aggressive/long-delay prior anchor.,1,0.0
+likelihood_025,belief,Sharper acceleration likelihood.,1,0.0
+likelihood_10,belief,Flatter acceleration likelihood.,1,0.0
+safety_threshold_90,safety,Less conservative posterior safety screen.,1,0.0
+safety_threshold_99,safety,More conservative posterior safety screen.,1,0.0
+noexposure_90,waiting,Reduced outside-exposure safety score.,1,0.0
+noexposure_75,waiting,Stronger diagnostic reduction in outside-exposure safety score.,1,0.0
+av_safety_weight_50,utility,Safety-profile weight diagnostic.,1,0.0
+av_safety_weight_55,utility,Safety-profile weight diagnostic.,1,0.0
+av_safety_weight_65,utility,Safety-profile weight diagnostic.,1,0.0
+mismatch_attenuated,mismatch,Executed HV commands are twenty per cent weaker.,1,0.0
+mismatch_amplified,mismatch,Executed HV commands are twenty per cent stronger.,1,0.0
+mismatch_adverse,mismatch,Yield is weaker while blocking is stronger than planned.,1,0.0
+joint_wait_75_threshold_90,joint_waiting,Joint waiting-value and safety-screen stress test.,1,0.0
+joint_wait_75_threshold_99,joint_waiting,Joint waiting-value and safety-screen stress test.,1,0.0
+joint_wait_90_threshold_90,joint_waiting,Joint waiting-value and safety-screen stress test.,1,0.0
+joint_wait_90_threshold_99,joint_waiting,Joint waiting-value and safety-screen stress test.,1,0.0
+observation_noise_025,observation,Gaussian interval-level acceleration observation noise.,10,0.25
+observation_noise_050,observation,Gaussian interval-level acceleration observation noise.,10,0.5
+observation_noise_100,observation,Gaussian interval-level acceleration observation noise.,10,1.0
+joint_noise050_mismatch_adverse,joint_robustness,Moderate observation noise with adverse execution mismatch.,10,0.5

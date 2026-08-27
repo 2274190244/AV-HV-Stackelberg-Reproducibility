@@ -1,0 +1,22 @@
+contrast_id,reference_condition,treatment_condition,interpretation,aggregation,av_profile,true_hv_profile,true_delay_nominal_s,reference_action,treatment_action,changed,count,denominator,proportion,claim_type
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A1,A1,0,1359,13500,0.100666666667,final_action_transition
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A1,A2,1,20,13500,0.00148148148148,final_action_transition
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A2,A1,1,3,13500,0.000222222222222,final_action_transition
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A2,A2,0,654,13500,0.0484444444444,final_action_transition
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A3,A2,1,9,13500,0.000666666666667,final_action_transition
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A3,A3,0,11455,13500,0.848518518519,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A1,A1,0,1314,13500,0.0973333333333,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A1,1,65,13500,0.00481481481481,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A2,0,648,13500,0.048,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A3,1,7,13500,0.000518518518519,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A3,A2,1,9,13500,0.000666666666667,final_action_transition
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A3,A3,0,11457,13500,0.848666666667,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A1,0,1327,13500,0.0982962962963,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A2,1,33,13500,0.00244444444444,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A3,1,2,13500,0.000148148148148,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A1,1,228,13500,0.0168888888889,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A2,0,423,13500,0.0313333333333,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A3,1,32,13500,0.00237037037037,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A1,1,207,13500,0.0153333333333,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A2,1,319,13500,0.0236296296296,final_action_transition
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A3,0,10929,13500,0.809555555556,final_action_transition

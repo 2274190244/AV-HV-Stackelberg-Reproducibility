@@ -1,0 +1,29 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "numerical",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Augmented scenario-bank size check.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "added_scientific_values_source": "lhs_seed_3031",
+    "augmentation_seed": 3031,
+    "bank_id": "baseline_augmented_1000",
+    "count": 1000,
+    "mode": "augment_baseline",
+    "original_count": 500,
+    "original_scientific_values_source": "authoritative_baseline_exact_copy"
+  },
+  "semantic_label": "scenario_bank_1000",
+  "simulate_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "bank_1000_augmented"
+}

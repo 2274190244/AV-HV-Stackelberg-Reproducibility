@@ -1,0 +1,443 @@
+contrast_id,reference_condition,treatment_condition,interpretation,aggregation,av_profile,true_hv_profile,true_delay_nominal_s,reference_action,treatment_action,changed,count,denominator,proportion
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A1,A1,0,1359,13500,0.100666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A1,A2,1,20,13500,0.00148148148148
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A2,A1,1,3,13500,0.000222222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A2,A2,0,654,13500,0.0484444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A3,A2,1,9,13500,0.000666666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,overall,ALL,ALL,,A3,A3,0,11455,13500,0.848518518519
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,balanced,ALL,,A1,A1,0,657,4500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,balanced,ALL,,A2,A2,0,63,4500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,balanced,ALL,,A3,A3,0,3780,4500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A1,A1,0,702,4500,0.156
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A1,A2,1,20,4500,0.00444444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A2,A1,1,3,4500,0.000666666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A2,A2,0,591,4500,0.131333333333
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A3,A2,1,9,4500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,efficiency_oriented,ALL,,A3,A3,0,3175,4500,0.705555555556
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,av_profile,safety_oriented,ALL,,A3,A3,0,4500,4500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A1,A1,0,452,4500,0.100444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A1,A2,1,5,4500,0.00111111111111
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A2,A1,1,1,4500,0.000222222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A2,A2,0,218,4500,0.0484444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A3,A2,1,5,4500,0.00111111111111
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,aggressive,,A3,A3,0,3819,4500,0.848666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A1,A1,0,455,4500,0.101111111111
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A1,A2,1,9,4500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A2,A1,1,1,4500,0.000222222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A2,A2,0,216,4500,0.048
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A3,A2,1,1,4500,0.000222222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,cautious,,A3,A3,0,3818,4500,0.848444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A1,A1,0,452,4500,0.100444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A1,A2,1,6,4500,0.00133333333333
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A2,A1,1,1,4500,0.000222222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A2,A2,0,220,4500,0.0488888888889
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A3,A2,1,3,4500,0.000666666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_hv_profile,ALL,moderate,,A3,A3,0,3818,4500,0.848444444444
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,0.75,A1,A1,0,441,4500,0.098
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,0.75,A1,A2,1,4,4500,0.000888888888889
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,0.75,A2,A2,0,226,4500,0.0502222222222
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,0.75,A3,A2,1,6,4500,0.00133333333333
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,0.75,A3,A3,0,3823,4500,0.849555555556
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.25,A1,A1,0,459,4500,0.102
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.25,A1,A2,1,7,4500,0.00155555555556
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.25,A2,A2,0,215,4500,0.0477777777778
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.25,A3,A2,1,3,4500,0.000666666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.25,A3,A3,0,3816,4500,0.848
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.5,A1,A1,0,459,4500,0.102
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.5,A1,A2,1,9,4500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.5,A2,A1,1,3,4500,0.000666666666667
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.5,A2,A2,0,213,4500,0.0473333333333
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,true_delay,ALL,ALL,1.5,A3,A3,0,3816,4500,0.848
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,0.75,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,0.75,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,0.75,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.25,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.25,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.25,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.5,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.5,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,aggressive,1.5,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,0.75,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,0.75,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,0.75,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.25,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.25,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.25,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.5,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.5,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,cautious,1.5,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,0.75,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,0.75,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,0.75,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.25,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.25,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.25,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.5,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.5,A2,A2,0,7,500,0.014
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,balanced,moderate,1.5,A3,A3,0,420,500,0.84
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,0.75,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,0.75,A2,A2,0,68,500,0.136
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,0.75,A3,A2,1,4,500,0.008
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,0.75,A3,A3,0,355,500,0.71
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.25,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.25,A1,A2,1,2,500,0.004
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.25,A2,A2,0,65,500,0.13
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.25,A3,A2,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.25,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.5,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.5,A1,A2,1,3,500,0.006
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.5,A2,A1,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.5,A2,A2,0,64,500,0.128
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,aggressive,1.5,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,0.75,A1,A1,0,76,500,0.152
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,0.75,A1,A2,1,3,500,0.006
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,0.75,A2,A2,0,67,500,0.134
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,0.75,A3,A3,0,354,500,0.708
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.25,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.25,A1,A2,1,3,500,0.006
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.25,A2,A2,0,64,500,0.128
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.25,A3,A2,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.25,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.5,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.5,A1,A2,1,3,500,0.006
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.5,A2,A1,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.5,A2,A2,0,64,500,0.128
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,cautious,1.5,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,0.75,A1,A1,0,73,500,0.146
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,0.75,A1,A2,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,0.75,A2,A2,0,70,500,0.14
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,0.75,A3,A2,1,2,500,0.004
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,0.75,A3,A3,0,354,500,0.708
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.25,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.25,A1,A2,1,2,500,0.004
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.25,A2,A2,0,65,500,0.13
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.25,A3,A2,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.25,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.5,A1,A1,0,80,500,0.16
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.5,A1,A2,1,3,500,0.006
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.5,A2,A1,1,1,500,0.002
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.5,A2,A2,0,64,500,0.128
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,efficiency_oriented,moderate,1.5,A3,A3,0,352,500,0.704
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,aggressive,0.75,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,aggressive,1.25,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,aggressive,1.5,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,cautious,0.75,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,cautious,1.25,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,cautious,1.5,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,moderate,0.75,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,moderate,1.25,A3,A3,0,500,500,1
+BU_minus_FB,FB,BU,Total within-model consequence of enabling unilateral belief updating,full_factorial,safety_oriented,moderate,1.5,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A1,A1,0,1314,13500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A1,1,65,13500,0.00481481481481
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A2,0,648,13500,0.048
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A2,A3,1,7,13500,0.000518518518519
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A3,A2,1,9,13500,0.000666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,overall,ALL,ALL,,A3,A3,0,11457,13500,0.848666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,balanced,ALL,,A1,A1,0,657,4500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,balanced,ALL,,A2,A2,0,63,4500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,balanced,ALL,,A3,A3,0,3780,4500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A1,A1,0,657,4500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A2,A1,1,65,4500,0.0144444444444
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A2,A2,0,585,4500,0.13
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A2,A3,1,7,4500,0.00155555555556
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A3,A2,1,9,4500,0.002
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,efficiency_oriented,ALL,,A3,A3,0,3177,4500,0.706
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,av_profile,safety_oriented,ALL,,A3,A3,0,4500,4500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A2,A1,1,19,4500,0.00422222222222
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A2,A2,0,216,4500,0.048
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A2,A3,1,5,4500,0.00111111111111
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A3,A2,1,3,4500,0.000666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,aggressive,,A3,A3,0,3819,4500,0.848666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,cautious,,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,cautious,,A2,A1,1,26,4500,0.00577777777778
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,cautious,,A2,A2,0,214,4500,0.0475555555556
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,cautious,,A3,A2,1,3,4500,0.000666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,cautious,,A3,A3,0,3819,4500,0.848666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A2,A1,1,20,4500,0.00444444444444
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A2,A2,0,218,4500,0.0484444444444
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A2,A3,1,2,4500,0.000444444444444
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A3,A2,1,3,4500,0.000666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_hv_profile,ALL,moderate,,A3,A3,0,3819,4500,0.848666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,0.75,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,0.75,A2,A1,1,7,4500,0.00155555555556
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,0.75,A2,A2,0,226,4500,0.0502222222222
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,0.75,A2,A3,1,7,4500,0.00155555555556
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,0.75,A3,A3,0,3822,4500,0.849333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.25,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.25,A2,A1,1,28,4500,0.00622222222222
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.25,A2,A2,0,212,4500,0.0471111111111
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.25,A3,A2,1,3,4500,0.000666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.25,A3,A3,0,3819,4500,0.848666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.5,A1,A1,0,438,4500,0.0973333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.5,A2,A1,1,30,4500,0.00666666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.5,A2,A2,0,210,4500,0.0466666666667
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.5,A3,A2,1,6,4500,0.00133333333333
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,true_delay,ALL,ALL,1.5,A3,A3,0,3816,4500,0.848
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,0.75,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,0.75,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.25,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.25,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.5,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,aggressive,1.5,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,0.75,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,0.75,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.25,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.25,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.5,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,cautious,1.5,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,0.75,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,0.75,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.25,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.25,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.5,A2,A2,0,7,500,0.014
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,balanced,moderate,1.5,A3,A3,0,420,500,0.84
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,0.75,A2,A2,0,68,500,0.136
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,0.75,A2,A3,1,5,500,0.01
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,0.75,A3,A3,0,354,500,0.708
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.25,A2,A1,1,9,500,0.018
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.25,A2,A2,0,64,500,0.128
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.25,A3,A2,1,1,500,0.002
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.25,A3,A3,0,353,500,0.706
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.5,A2,A1,1,10,500,0.02
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.5,A2,A2,0,63,500,0.126
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.5,A3,A2,1,2,500,0.004
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,aggressive,1.5,A3,A3,0,352,500,0.704
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,0.75,A2,A1,1,6,500,0.012
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,0.75,A2,A2,0,67,500,0.134
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,0.75,A3,A3,0,354,500,0.708
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.25,A2,A1,1,10,500,0.02
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.25,A2,A2,0,63,500,0.126
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.25,A3,A2,1,1,500,0.002
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.25,A3,A3,0,353,500,0.706
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.5,A2,A1,1,10,500,0.02
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.5,A2,A2,0,63,500,0.126
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.5,A3,A2,1,2,500,0.004
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,cautious,1.5,A3,A3,0,352,500,0.704
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,0.75,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,0.75,A2,A1,1,1,500,0.002
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,0.75,A2,A2,0,70,500,0.14
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,0.75,A2,A3,1,2,500,0.004
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,0.75,A3,A3,0,354,500,0.708
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.25,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.25,A2,A1,1,9,500,0.018
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.25,A2,A2,0,64,500,0.128
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.25,A3,A2,1,1,500,0.002
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.25,A3,A3,0,353,500,0.706
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.5,A1,A1,0,73,500,0.146
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.5,A2,A1,1,10,500,0.02
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.5,A2,A2,0,63,500,0.126
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.5,A3,A2,1,2,500,0.004
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,efficiency_oriented,moderate,1.5,A3,A3,0,352,500,0.704
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,aggressive,0.75,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,aggressive,1.25,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,aggressive,1.5,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,cautious,0.75,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,cautious,1.25,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,cautious,1.5,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,moderate,0.75,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,moderate,1.25,A3,A3,0,500,500,1
+FB_minus_OL,OL,FB,Total within-model consequence of state feedback and repeated re-solving,full_factorial,safety_oriented,moderate,1.5,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A1,0,1327,13500,0.0982962962963
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A2,1,33,13500,0.00244444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A1,A3,1,2,13500,0.000148148148148
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A1,1,228,13500,0.0168888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A2,0,423,13500,0.0313333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A2,A3,1,32,13500,0.00237037037037
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A1,1,207,13500,0.0153333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A2,1,319,13500,0.0236296296296
+CI_minus_BU,BU,CI,Residual complete-information gap,overall,ALL,ALL,,A3,A3,0,10929,13500,0.809555555556
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A1,A1,0,655,4500,0.145555555556
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A1,A3,1,2,4500,0.000444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A2,A1,1,42,4500,0.00933333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A2,A2,0,1,4500,0.000222222222222
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A2,A3,1,20,4500,0.00444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A3,A1,1,176,4500,0.0391111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A3,A2,1,43,4500,0.00955555555556
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,balanced,ALL,,A3,A3,0,3561,4500,0.791333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A1,A1,0,672,4500,0.149333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A1,A2,1,33,4500,0.00733333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A2,A1,1,186,4500,0.0413333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A2,A2,0,422,4500,0.0937777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A2,A3,1,12,4500,0.00266666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A3,A1,1,31,4500,0.00688888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A3,A2,1,276,4500,0.0613333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,efficiency_oriented,ALL,,A3,A3,0,2868,4500,0.637333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,av_profile,safety_oriented,ALL,,A3,A3,0,4500,4500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A1,A1,0,434,4500,0.0964444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A1,A2,1,17,4500,0.00377777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A1,A3,1,2,4500,0.000444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A2,A1,1,6,4500,0.00133333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A2,A2,0,192,4500,0.0426666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A2,A3,1,30,4500,0.00666666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A3,A1,1,4,4500,0.000888888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A3,A2,1,24,4500,0.00533333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,aggressive,,A3,A3,0,3791,4500,0.842444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A1,A1,0,453,4500,0.100666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A1,A2,1,3,4500,0.000666666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A2,A1,1,159,4500,0.0353333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A2,A2,0,67,4500,0.0148888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A3,A1,1,177,4500,0.0393333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A3,A2,1,208,4500,0.0462222222222
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,cautious,,A3,A3,0,3433,4500,0.762888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A1,A1,0,440,4500,0.0977777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A1,A2,1,13,4500,0.00288888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A2,A1,1,63,4500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A2,A2,0,164,4500,0.0364444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A2,A3,1,2,4500,0.000444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A3,A1,1,26,4500,0.00577777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A3,A2,1,87,4500,0.0193333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_hv_profile,ALL,moderate,,A3,A3,0,3705,4500,0.823333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A1,A1,0,437,4500,0.0971111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A1,A2,1,2,4500,0.000444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A1,A3,1,2,4500,0.000444444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A2,A1,1,75,4500,0.0166666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A2,A2,0,147,4500,0.0326666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A2,A3,1,14,4500,0.00311111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A3,A1,1,71,4500,0.0157777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A3,A2,1,77,4500,0.0171111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,0.75,A3,A3,0,3675,4500,0.816666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A1,A1,0,445,4500,0.0988888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A1,A2,1,14,4500,0.00311111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A2,A1,1,74,4500,0.0164444444444
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A2,A2,0,141,4500,0.0313333333333
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A2,A3,1,10,4500,0.00222222222222
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A3,A1,1,68,4500,0.0151111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A3,A2,1,113,4500,0.0251111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.25,A3,A3,0,3635,4500,0.807777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A1,A1,0,445,4500,0.0988888888889
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A1,A2,1,17,4500,0.00377777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A2,A1,1,79,4500,0.0175555555556
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A2,A2,0,135,4500,0.03
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A2,A3,1,8,4500,0.00177777777778
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A3,A1,1,68,4500,0.0151111111111
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A3,A2,1,129,4500,0.0286666666667
+CI_minus_BU,BU,CI,Residual complete-information gap,true_delay,ALL,ALL,1.5,A3,A3,0,3619,4500,0.804222222222
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,0.75,A1,A1,0,71,500,0.142
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,0.75,A1,A3,1,2,500,0.004
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,0.75,A2,A3,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,0.75,A3,A3,0,420,500,0.84
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.25,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.25,A2,A3,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.25,A3,A1,1,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.25,A3,A3,0,419,500,0.838
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.5,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.5,A2,A1,1,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.5,A2,A3,1,6,500,0.012
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.5,A3,A1,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,aggressive,1.5,A3,A3,0,417,500,0.834
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,0.75,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,0.75,A2,A1,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,0.75,A3,A1,1,50,500,0.1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,0.75,A3,A2,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,0.75,A3,A3,0,367,500,0.734
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.25,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.25,A2,A1,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.25,A3,A1,1,50,500,0.1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.25,A3,A2,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.25,A3,A3,0,367,500,0.734
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.5,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.5,A2,A1,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.5,A3,A1,1,50,500,0.1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.5,A3,A2,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,cautious,1.5,A3,A3,0,367,500,0.734
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A2,A1,1,6,500,0.012
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A2,A2,0,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A3,A1,1,5,500,0.01
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A3,A2,1,11,500,0.022
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,0.75,A3,A3,0,404,500,0.808
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.25,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.25,A2,A1,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.25,A3,A1,1,8,500,0.016
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.25,A3,A2,1,11,500,0.022
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.25,A3,A3,0,401,500,0.802
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.5,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.5,A2,A1,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.5,A3,A1,1,9,500,0.018
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.5,A3,A2,1,12,500,0.024
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,balanced,moderate,1.5,A3,A3,0,399,500,0.798
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,0.75,A1,A1,0,71,500,0.142
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,0.75,A1,A2,1,2,500,0.004
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,0.75,A2,A2,0,67,500,0.134
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,0.75,A2,A3,1,5,500,0.01
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,0.75,A3,A3,0,355,500,0.71
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A1,A2,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A2,A1,1,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A2,A2,0,64,500,0.128
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A2,A3,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A3,A2,1,10,500,0.02
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.25,A3,A3,0,342,500,0.684
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A1,A2,1,8,500,0.016
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A2,A1,1,4,500,0.008
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A2,A2,0,61,500,0.122
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A2,A3,1,2,500,0.004
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A3,A2,1,14,500,0.028
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,aggressive,1.5,A3,A3,0,338,500,0.676
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A1,A1,0,76,500,0.152
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A2,A1,1,48,500,0.096
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A2,A2,0,22,500,0.044
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A3,A1,1,13,500,0.026
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A3,A2,1,58,500,0.116
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,0.75,A3,A3,0,283,500,0.566
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A1,A1,0,79,500,0.158
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A1,A2,1,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A2,A1,1,45,500,0.09
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A2,A2,0,23,500,0.046
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A3,A1,1,8,500,0.016
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A3,A2,1,68,500,0.136
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.25,A3,A3,0,276,500,0.552
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A1,A1,0,79,500,0.158
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A1,A2,1,2,500,0.004
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A2,A1,1,45,500,0.09
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A2,A2,0,22,500,0.044
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A3,A1,1,6,500,0.012
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A3,A2,1,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,cautious,1.5,A3,A3,0,273,500,0.546
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A1,A1,0,73,500,0.146
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A2,A1,1,14,500,0.028
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A2,A2,0,57,500,0.114
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A2,A3,1,2,500,0.004
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A3,A1,1,3,500,0.006
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A3,A2,1,5,500,0.01
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,0.75,A3,A3,0,346,500,0.692
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A1,A1,0,74,500,0.148
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A1,A2,1,6,500,0.012
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A2,A1,1,14,500,0.028
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A2,A2,0,54,500,0.108
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A3,A1,1,1,500,0.002
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A3,A2,1,21,500,0.042
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.25,A3,A3,0,330,500,0.66
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A1,A1,0,74,500,0.148
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A1,A2,1,7,500,0.014
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A2,A1,1,15,500,0.03
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A2,A2,0,52,500,0.104
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A3,A2,1,27,500,0.054
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,efficiency_oriented,moderate,1.5,A3,A3,0,325,500,0.65
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,aggressive,0.75,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,aggressive,1.25,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,aggressive,1.5,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,cautious,0.75,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,cautious,1.25,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,cautious,1.5,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,moderate,0.75,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,moderate,1.25,A3,A3,0,500,500,1
+CI_minus_BU,BU,CI,Residual complete-information gap,full_factorial,safety_oriented,moderate,1.5,A3,A3,0,500,500,1

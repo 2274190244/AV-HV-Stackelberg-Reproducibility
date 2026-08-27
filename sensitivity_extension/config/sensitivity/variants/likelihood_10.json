@@ -1,0 +1,26 @@
+{
+  "config_overrides": {
+    "belief": {
+      "likelihood_scale_mps2": 1.0
+    }
+  },
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "belief",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Flatter acceleration likelihood.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "likelihood_sigma_100",
+  "simulate_conditions": [
+    "BU"
+  ],
+  "variant_id": "likelihood_10"
+}

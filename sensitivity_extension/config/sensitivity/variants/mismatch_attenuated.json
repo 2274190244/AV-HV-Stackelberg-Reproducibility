@@ -1,0 +1,28 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {
+    "hv_block_acceleration_mps2": 0.8,
+    "hv_yield_acceleration_mps2": -1.6
+  },
+  "execution_seeds": [
+    0
+  ],
+  "group": "mismatch",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Executed HV commands are twenty per cent weaker.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "mismatch_attenuated",
+  "simulate_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "mismatch_attenuated"
+}

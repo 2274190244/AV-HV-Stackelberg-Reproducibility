@@ -1,0 +1,18 @@
+{
+  "case_type": "BU_changes_FB_action",
+  "description": "Matched baseline cell where BU and FB end with different AV actions.",
+  "reference_variant": "baseline",
+  "treatment_variant": "baseline",
+  "run_ids": [
+    "SCN0090__efficiency_oriented__aggressive__1.50__FB",
+    "SCN0090__efficiency_oriented__aggressive__1.50__BU"
+  ],
+  "directory": "02_BU_changes_FB_action",
+  "reference_seed": 0,
+  "treatment_seed": 0,
+  "stable_run_keys": [
+    "SCN0090__efficiency_oriented__aggressive__1.50__FB",
+    "SCN0090__efficiency_oriented__aggressive__1.50__BU"
+  ],
+  "reextracted": true
+}

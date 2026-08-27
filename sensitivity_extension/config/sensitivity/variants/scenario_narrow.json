@@ -1,0 +1,39 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "scenario",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Matched remap to a narrower interaction range.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "matched_narrow_500",
+    "bounds": {
+      "closing_speed_initial_mps": [
+        -2.0,
+        2.0
+      ],
+      "safety_margin_initial_m": [
+        -10.0,
+        10.0
+      ],
+      "v_a_initial_mps": [
+        22.0,
+        30.0
+      ]
+    },
+    "count": 500,
+    "mode": "remap_baseline_units"
+  },
+  "semantic_label": "scenario_range_narrow",
+  "simulate_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "scenario_narrow"
+}

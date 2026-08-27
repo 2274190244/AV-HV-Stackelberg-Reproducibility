@@ -1,0 +1,22 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "observation",
+  "observation_likelihood_mode": "interval_mean",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Zero-noise interval-mean observation control.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "observation_interval_mean_control",
+  "simulate_conditions": [
+    "BU"
+  ],
+  "variant_id": "observation_interval_mean_control"
+}

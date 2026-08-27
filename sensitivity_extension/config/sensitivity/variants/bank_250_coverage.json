@@ -1,0 +1,26 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "numerical",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Coverage-preserving smaller scenario bank.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_coverage_subset_250",
+    "count": 250,
+    "mode": "coverage_subset",
+    "scientific_values_source": "authoritative_baseline_exact_copy"
+  },
+  "semantic_label": "scenario_bank_250",
+  "simulate_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "bank_250_coverage"
+}

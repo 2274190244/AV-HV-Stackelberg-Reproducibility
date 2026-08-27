@@ -1,0 +1,113 @@
+aggregation,information_condition,av_profile,metric,denominator,mean,median,q05,q25,q75,q95,nonzero_count,nonzero_rate,denominator_rule
+condition,BU,ALL,initiation_time_s,2045,0.366014669927,0,0,0,1,1.5,731,0.357457212714,runs with merge initiation
+condition,BU,ALL,completion_time_s,2045,7.06601466993,6.7,6.7,6.7,7.7,8.2,2045,1,runs with completed merge
+condition,BU,ALL,waiting_time_s,2045,0.366014669927,0,0,0,1,1.5,731,0.357457212714,runs with merge initiation
+condition,BU,ALL,temporary_wait_count,13500,5.09274074074,6,0,6,6,6,11467,0.849407407407,all runs
+condition,BU,ALL,delta_v_a_mps,13500,0.0546296296296,0,0,0,0,0.5,732,0.0542222222222,all runs; realised end-minus-start AV speed
+condition,BU,ALL,av_control_effort_m2_s3,13500,0.0546296296296,0,0,0,0,0.5,732,0.0542222222222,all runs; zero values retained
+condition,BU,ALL,hv_control_effort_m2_s3,13500,1.69611018846,1.7,1.4262135488,1.5,2,2,13087,0.969407407407,all runs; zero values retained
+condition,CI,ALL,initiation_time_s,2537,0.331296807253,0,0,0,0.5,1.5,791,0.311785573512,runs with merge initiation
+condition,CI,ALL,completion_time_s,2537,7.03129680725,6.7,6.7,6.7,7.2,8.2,2537,1,runs with completed merge
+condition,CI,ALL,waiting_time_s,2537,0.331296807253,0,0,0,0.5,1.5,791,0.311785573512,runs with merge initiation
+condition,CI,ALL,temporary_wait_count,13500,4.87281481481,6,0,6,6,6,10968,0.812444444444,all runs
+condition,CI,ALL,delta_v_a_mps,13500,0.0620740740741,0,0,0,0,0.5,791,0.0585925925926,all runs; realised end-minus-start AV speed
+condition,CI,ALL,av_control_effort_m2_s3,13500,0.0620740740741,0,0,0,0,0.5,791,0.0585925925926,all runs; zero values retained
+condition,CI,ALL,hv_control_effort_m2_s3,13500,1.63316012825,1.7,0,1.5,2,2,12589,0.932518518519,all runs; zero values retained
+condition,FB,ALL,initiation_time_s,2036,0.356581532417,0,0,0,1,1.5,722,0.354616895874,runs with merge initiation
+condition,FB,ALL,completion_time_s,2036,7.05658153242,6.7,6.7,6.7,7.7,8.2,2036,1,runs with completed merge
+condition,FB,ALL,waiting_time_s,2036,0.356581532417,0,0,0,1,1.5,722,0.354616895874,runs with merge initiation
+condition,FB,ALL,temporary_wait_count,13500,5.09555555556,6,0,6,6,6,11473,0.849851851852,all runs
+condition,FB,ALL,delta_v_a_mps,13500,0.0535555555556,0,0,0,0,0.5,729,0.054,all runs; realised end-minus-start AV speed
+condition,FB,ALL,av_control_effort_m2_s3,13500,0.0535555555556,0,0,0,0,0.5,729,0.054,all runs; zero values retained
+condition,FB,ALL,hv_control_effort_m2_s3,13500,1.69559907735,1.7,1.4262135488,1.5,2,2,13083,0.969111111111,all runs; zero values retained
+condition,OL,ALL,initiation_time_s,2034,0.371681415929,0,0,0,1,1.5,720,0.353982300885,runs with merge initiation
+condition,OL,ALL,completion_time_s,2034,7.07168141593,6.7,6.7,6.7,7.7,8.2,2034,1,runs with completed merge
+condition,OL,ALL,waiting_time_s,2034,0.371681415929,0,0,0,1,1.5,720,0.353982300885,runs with merge initiation
+condition,OL,ALL,temporary_wait_count,13500,0.849333333333,1,0,1,1,1,11466,0.849333333333,all runs
+condition,OL,ALL,delta_v_a_mps,13500,0.056,0,0,0,0,0.5,720,0.0533333333333,all runs; realised end-minus-start AV speed
+condition,OL,ALL,av_control_effort_m2_s3,13500,0.056,0,0,0,0,0.5,720,0.0533333333333,all runs; zero values retained
+condition,OL,ALL,hv_control_effort_m2_s3,13500,1.69685833661,1.7,1.4262135488,1.5,2,2,13092,0.969777777778,all runs; zero values retained
+condition_by_av_profile,BU,balanced,initiation_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,BU,balanced,completion_time_s,720,6.75625,6.7,6.7,6.7,6.7,7.2,720,1,runs with completed merge
+condition_by_av_profile,BU,balanced,waiting_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,BU,balanced,temporary_wait_count,4500,5.04,6,0,6,6,6,3780,0.84,all runs
+condition_by_av_profile,BU,balanced,delta_v_a_mps,4500,0.009,0,0,0,0,0,63,0.014,all runs; realised end-minus-start AV speed
+condition_by_av_profile,BU,balanced,av_control_effort_m2_s3,4500,0.009,0,0,0,0,0,63,0.014,all runs; zero values retained
+condition_by_av_profile,BU,balanced,hv_control_effort_m2_s3,4500,1.69845833661,1.7,1.4262135488,1.5,2,2,4362,0.969333333333,all runs; zero values retained
+condition_by_av_profile,BU,efficiency_oriented,initiation_time_s,1325,0.534339622642,0.5,0,0,1,1.5,668,0.504150943396,runs with merge initiation
+condition_by_av_profile,BU,efficiency_oriented,completion_time_s,1325,7.23433962264,7.2,6.7,6.7,7.7,8.2,1325,1,runs with completed merge
+condition_by_av_profile,BU,efficiency_oriented,waiting_time_s,1325,0.534339622642,0.5,0,0,1,1.5,668,0.504150943396,runs with merge initiation
+condition_by_av_profile,BU,efficiency_oriented,temporary_wait_count,4500,4.23822222222,6,0,0,6,6,3187,0.708222222222,all runs
+condition_by_av_profile,BU,efficiency_oriented,delta_v_a_mps,4500,0.154888888889,0,0,0,0,1,669,0.148666666667,all runs; realised end-minus-start AV speed
+condition_by_av_profile,BU,efficiency_oriented,av_control_effort_m2_s3,4500,0.154888888889,0,0,0,0,1,669,0.148666666667,all runs; zero values retained
+condition_by_av_profile,BU,efficiency_oriented,hv_control_effort_m2_s3,4500,1.6727472255,1.7,0,1.5,2,2,4225,0.938888888889,all runs; zero values retained
+condition_by_av_profile,BU,safety_oriented,initiation_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,BU,safety_oriented,completion_time_s,0,,,,,,,0,,runs with completed merge
+condition_by_av_profile,BU,safety_oriented,waiting_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,BU,safety_oriented,temporary_wait_count,4500,6,6,6,6,6,6,4500,1,all runs
+condition_by_av_profile,BU,safety_oriented,delta_v_a_mps,4500,0,0,0,0,0,0,0,0,all runs; realised end-minus-start AV speed
+condition_by_av_profile,BU,safety_oriented,av_control_effort_m2_s3,4500,0,0,0,0,0,0,0,0,all runs; zero values retained
+condition_by_av_profile,BU,safety_oriented,hv_control_effort_m2_s3,4500,1.71712500328,1.7,1.5,1.5,2,2,4500,1,all runs; zero values retained
+condition_by_av_profile,CI,balanced,initiation_time_s,917,0.0272628135224,0,0,0,0,0,44,0.0479825517993,runs with merge initiation
+condition_by_av_profile,CI,balanced,completion_time_s,917,6.72726281352,6.7,6.7,6.7,6.7,6.7,917,1,runs with completed merge
+condition_by_av_profile,CI,balanced,waiting_time_s,917,0.0272628135224,0,0,0,0,0,44,0.0479825517993,runs with merge initiation
+condition_by_av_profile,CI,balanced,temporary_wait_count,4500,4.77733333333,6,0,6,6,6,3583,0.796222222222,all runs
+condition_by_av_profile,CI,balanced,delta_v_a_mps,4500,0.00555555555556,0,0,0,0,0,44,0.00977777777778,all runs; realised end-minus-start AV speed
+condition_by_av_profile,CI,balanced,av_control_effort_m2_s3,4500,0.00555555555556,0,0,0,0,0,44,0.00977777777778,all runs; zero values retained
+condition_by_av_profile,CI,balanced,hv_control_effort_m2_s3,4500,1.61652500328,1.7,0,1.5,2,2,4150,0.922222222222,all runs; zero values retained
+condition_by_av_profile,CI,efficiency_oriented,initiation_time_s,1620,0.503395061728,0,0,0,1,1.5,747,0.461111111111,runs with merge initiation
+condition_by_av_profile,CI,efficiency_oriented,completion_time_s,1620,7.20339506173,6.7,6.7,6.7,7.7,8.2,1620,1,runs with completed merge
+condition_by_av_profile,CI,efficiency_oriented,waiting_time_s,1620,0.503395061728,0,0,0,1,1.5,747,0.461111111111,runs with merge initiation
+condition_by_av_profile,CI,efficiency_oriented,temporary_wait_count,4500,3.84111111111,6,0,0,6,6,2885,0.641111111111,all runs
+condition_by_av_profile,CI,efficiency_oriented,delta_v_a_mps,4500,0.180666666667,0,0,0,0,1.5,747,0.166,all runs; realised end-minus-start AV speed
+condition_by_av_profile,CI,efficiency_oriented,av_control_effort_m2_s3,4500,0.180666666667,0,0,0,0,1.5,747,0.166,all runs; zero values retained
+condition_by_av_profile,CI,efficiency_oriented,hv_control_effort_m2_s3,4500,1.56583037819,1.7,0,1.5,2,2,3939,0.875333333333,all runs; zero values retained
+condition_by_av_profile,CI,safety_oriented,initiation_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,CI,safety_oriented,completion_time_s,0,,,,,,,0,,runs with completed merge
+condition_by_av_profile,CI,safety_oriented,waiting_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,CI,safety_oriented,temporary_wait_count,4500,6,6,6,6,6,6,4500,1,all runs
+condition_by_av_profile,CI,safety_oriented,delta_v_a_mps,4500,0,0,0,0,0,0,0,0,all runs; realised end-minus-start AV speed
+condition_by_av_profile,CI,safety_oriented,av_control_effort_m2_s3,4500,0,0,0,0,0,0,0,0,all runs; zero values retained
+condition_by_av_profile,CI,safety_oriented,hv_control_effort_m2_s3,4500,1.71712500328,1.7,1.5,1.5,2,2,4500,1,all runs; zero values retained
+condition_by_av_profile,FB,balanced,initiation_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,FB,balanced,completion_time_s,720,6.75625,6.7,6.7,6.7,6.7,7.2,720,1,runs with completed merge
+condition_by_av_profile,FB,balanced,waiting_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,FB,balanced,temporary_wait_count,4500,5.04,6,0,6,6,6,3780,0.84,all runs
+condition_by_av_profile,FB,balanced,delta_v_a_mps,4500,0.009,0,0,0,0,0,63,0.014,all runs; realised end-minus-start AV speed
+condition_by_av_profile,FB,balanced,av_control_effort_m2_s3,4500,0.009,0,0,0,0,0,63,0.014,all runs; zero values retained
+condition_by_av_profile,FB,balanced,hv_control_effort_m2_s3,4500,1.69845833661,1.7,1.4262135488,1.5,2,2,4362,0.969333333333,all runs; zero values retained
+condition_by_av_profile,FB,efficiency_oriented,initiation_time_s,1316,0.520896656535,0.5,0,0,1,1.5,659,0.500759878419,runs with merge initiation
+condition_by_av_profile,FB,efficiency_oriented,completion_time_s,1316,7.22089665653,7.2,6.7,6.7,7.7,8.2,1316,1,runs with completed merge
+condition_by_av_profile,FB,efficiency_oriented,waiting_time_s,1316,0.520896656535,0.5,0,0,1,1.5,659,0.500759878419,runs with merge initiation
+condition_by_av_profile,FB,efficiency_oriented,temporary_wait_count,4500,4.24666666667,6,0,0,6,6,3193,0.709555555556,all runs
+condition_by_av_profile,FB,efficiency_oriented,delta_v_a_mps,4500,0.151666666667,0,0,0,0,1,666,0.148,all runs; realised end-minus-start AV speed
+condition_by_av_profile,FB,efficiency_oriented,av_control_effort_m2_s3,4500,0.151666666667,0,0,0,0,1,666,0.148,all runs; zero values retained
+condition_by_av_profile,FB,efficiency_oriented,hv_control_effort_m2_s3,4500,1.67121389217,1.7,0,1.5,2,2,4221,0.938,all runs; zero values retained
+condition_by_av_profile,FB,safety_oriented,initiation_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,FB,safety_oriented,completion_time_s,0,,,,,,,0,,runs with completed merge
+condition_by_av_profile,FB,safety_oriented,waiting_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,FB,safety_oriented,temporary_wait_count,4500,6,6,6,6,6,6,4500,1,all runs
+condition_by_av_profile,FB,safety_oriented,delta_v_a_mps,4500,0,0,0,0,0,0,0,0,all runs; realised end-minus-start AV speed
+condition_by_av_profile,FB,safety_oriented,av_control_effort_m2_s3,4500,0,0,0,0,0,0,0,0,all runs; zero values retained
+condition_by_av_profile,FB,safety_oriented,hv_control_effort_m2_s3,4500,1.71712500328,1.7,1.5,1.5,2,2,4500,1,all runs; zero values retained
+condition_by_av_profile,OL,balanced,initiation_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,OL,balanced,completion_time_s,720,6.75625,6.7,6.7,6.7,6.7,7.2,720,1,runs with completed merge
+condition_by_av_profile,OL,balanced,waiting_time_s,720,0.05625,0,0,0,0,0.5,63,0.0875,runs with merge initiation
+condition_by_av_profile,OL,balanced,temporary_wait_count,4500,0.84,1,0,1,1,1,3780,0.84,all runs
+condition_by_av_profile,OL,balanced,delta_v_a_mps,4500,0.009,0,0,0,0,0,63,0.014,all runs; realised end-minus-start AV speed
+condition_by_av_profile,OL,balanced,av_control_effort_m2_s3,4500,0.009,0,0,0,0,0,63,0.014,all runs; zero values retained
+condition_by_av_profile,OL,balanced,hv_control_effort_m2_s3,4500,1.69845833661,1.7,1.4262135488,1.5,2,2,4362,0.969333333333,all runs; zero values retained
+condition_by_av_profile,OL,efficiency_oriented,initiation_time_s,1314,0.544520547945,0.25,0,0,1,1.5,657,0.5,runs with merge initiation
+condition_by_av_profile,OL,efficiency_oriented,completion_time_s,1314,7.24452054795,6.95,6.7,6.7,7.7,8.2,1314,1,runs with completed merge
+condition_by_av_profile,OL,efficiency_oriented,waiting_time_s,1314,0.544520547945,0.25,0,0,1,1.5,657,0.5,runs with merge initiation
+condition_by_av_profile,OL,efficiency_oriented,temporary_wait_count,4500,0.708,1,0,0,1,1,3186,0.708,all runs
+condition_by_av_profile,OL,efficiency_oriented,delta_v_a_mps,4500,0.159,0,0,0,0,1.5,657,0.146,all runs; realised end-minus-start AV speed
+condition_by_av_profile,OL,efficiency_oriented,av_control_effort_m2_s3,4500,0.159,0,0,0,0,1.5,657,0.146,all runs; zero values retained
+condition_by_av_profile,OL,efficiency_oriented,hv_control_effort_m2_s3,4500,1.67499166994,1.7,0,1.5,2,2,4230,0.94,all runs; zero values retained
+condition_by_av_profile,OL,safety_oriented,initiation_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,OL,safety_oriented,completion_time_s,0,,,,,,,0,,runs with completed merge
+condition_by_av_profile,OL,safety_oriented,waiting_time_s,0,,,,,,,0,,runs with merge initiation
+condition_by_av_profile,OL,safety_oriented,temporary_wait_count,4500,1,1,1,1,1,1,4500,1,all runs
+condition_by_av_profile,OL,safety_oriented,delta_v_a_mps,4500,0,0,0,0,0,0,0,0,all runs; realised end-minus-start AV speed
+condition_by_av_profile,OL,safety_oriented,av_control_effort_m2_s3,4500,0,0,0,0,0,0,0,0,all runs; zero values retained
+condition_by_av_profile,OL,safety_oriented,hv_control_effort_m2_s3,4500,1.71712500328,1.7,1.5,1.5,2,2,4500,1,all runs; zero values retained

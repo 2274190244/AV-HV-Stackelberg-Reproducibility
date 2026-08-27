@@ -1,0 +1,31 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110
+  ],
+  "group": "observation",
+  "observation_likelihood_mode": "interval_mean",
+  "observation_noise_std_mps2": 1.0,
+  "purpose": "Gaussian noise on the interval-mean acceleration observation.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "observation_noise_100",
+  "simulate_conditions": [
+    "BU"
+  ],
+  "variant_id": "observation_noise_100"
+}

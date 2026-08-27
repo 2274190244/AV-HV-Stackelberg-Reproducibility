@@ -1,0 +1,14 @@
+variant_id,reference_variant_id,label,seed,completion_delta_pp,margin_violation_delta_pp
+mismatch_attenuated,baseline,Attenuated,0,0.05185185190000052,-0.0814814814815
+mismatch_amplified,baseline,Amplified,0,-0.02962962958149018,3.0740740740740504
+mismatch_adverse,baseline,Adverse,0,-0.02962962958149018,3.0740740740740504
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1101,-0.09629629629628877,-0.022222222222220006
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1102,-0.08888888888888002,-0.022222222222220006
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1103,-0.09629629629628877,-0.022222222222220006
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1104,-0.08888888888888002,-0.029629629629630144
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1105,-0.1037037037037003,-0.022222222222220006
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1106,-0.06666666666665932,0.0
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1107,-0.0814814814814796,-0.029629629629630144
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1108,-0.08888888888888002,-0.04444444444444036
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1109,-0.08888888888888002,-0.022222222222220006
+joint_noise050_mismatch_adverse,mismatch_adverse,Joint noise + adverse mismatch,1110,-0.08888888888888002,-0.03703703703704028

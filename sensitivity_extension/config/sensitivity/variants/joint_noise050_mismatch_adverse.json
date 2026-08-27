@@ -1,0 +1,37 @@
+{
+  "config_overrides": {},
+  "execution_model_overrides": {
+    "hv_block_acceleration_mps2": 1.2,
+    "hv_yield_acceleration_mps2": -1.6
+  },
+  "execution_seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110
+  ],
+  "group": "joint_robustness",
+  "observation_likelihood_mode": "interval_mean",
+  "observation_noise_std_mps2": 0.5,
+  "purpose": "Moderate interval-mean observation noise with adverse execution mismatch.",
+  "reuse_reference": {
+    "execution_seed": 0,
+    "variant_id": "mismatch_adverse"
+  },
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "observation_noise_050_plus_adverse_mismatch",
+  "simulate_conditions": [
+    "BU"
+  ],
+  "variant_id": "joint_noise050_mismatch_adverse"
+}

@@ -1,0 +1,753 @@
+{
+  "av_actions": {
+    "A1": {
+      "label": "immediate_merge",
+      "post_trigger_acceleration_mps2": 0.0,
+      "pre_trigger_acceleration_mps2": 0.0,
+      "trigger_rule": "current_decision_epoch"
+    },
+    "A2": {
+      "label": "accelerate_to_trigger",
+      "no_trigger_completion_benefit": false,
+      "no_trigger_feasible_merge": false,
+      "no_trigger_rollout": "diagnostic_noninitiating",
+      "post_trigger_acceleration_mps2": 0.0,
+      "pre_trigger_acceleration_source": "model.av_adjust_acceleration_mps2",
+      "trigger_rule": "earliest_future_decision_aligned_posterior_safe_trigger"
+    },
+    "A3": {
+      "acceleration_mps2": 0.0,
+      "feedback_execution": "one_decision_interval_then_resolve",
+      "label": "wait",
+      "open_loop_execution": "freeze_to_final_deferral"
+    },
+    "order": [
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "av_profiles": {
+    "balanced": {
+      "weights": {
+        "control_cost": 0.15,
+        "efficiency": 0.425,
+        "safety": 0.425
+      }
+    },
+    "efficiency_oriented": {
+      "weights": {
+        "control_cost": 0.15,
+        "efficiency": 0.6,
+        "safety": 0.25
+      }
+    },
+    "safety_oriented": {
+      "weights": {
+        "control_cost": 0.15,
+        "efficiency": 0.25,
+        "safety": 0.6
+      }
+    }
+  },
+  "belief": {
+    "bu_representation": "sequential_posterior",
+    "ci_representation": "point_mass_on_true_state",
+    "fb_representation": "common_prior_frozen",
+    "likelihood_error": "sum_squared_error_over_non_overlapping_interval",
+    "likelihood_observation": "effective_hv_acceleration_sequence",
+    "likelihood_scale_mps2": 0.5,
+    "modal_response_method": "posterior_mass_by_state_specific_best_response",
+    "modal_response_tie_order": [
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "normalisation": "logsumexp",
+    "ol_representation": "common_prior_frozen",
+    "prior_anchor_state_id": "moderate__1.25",
+    "prior_probabilities": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.6,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "safe_probability_threshold": 0.95,
+    "safe_threshold_comparison": "greater_than_or_equal",
+    "state_order": [
+      "cautious__0.75",
+      "cautious__1.25",
+      "cautious__1.50",
+      "moderate__0.75",
+      "moderate__1.25",
+      "moderate__1.50",
+      "aggressive__0.75",
+      "aggressive__1.25",
+      "aggressive__1.50"
+    ],
+    "terminal_update_creates_decision": false,
+    "terminal_update_epoch": 6,
+    "update_after_merge_initiation": false,
+    "update_before_executable_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "condition_rules": {
+    "BU": {
+      "belief_rule": "sequential_posterior",
+      "freeze_complete_schedule_at_epoch_zero": false,
+      "physical_state_feedback": true,
+      "resolve_each_premerge_epoch": true
+    },
+    "CI": {
+      "belief_rule": "point_mass_true_state",
+      "freeze_complete_schedule_at_epoch_zero": false,
+      "physical_state_feedback": true,
+      "resolve_each_premerge_epoch": true
+    },
+    "FB": {
+      "belief_rule": "common_prior_frozen",
+      "freeze_complete_schedule_at_epoch_zero": false,
+      "physical_state_feedback": true,
+      "resolve_each_premerge_epoch": true
+    },
+    "OL": {
+      "belief_rule": "common_prior_frozen",
+      "freeze_complete_schedule_at_epoch_zero": true,
+      "physical_state_feedback": false,
+      "resolve_each_premerge_epoch": false
+    }
+  },
+  "config_status": "frozen",
+  "experiment": {
+    "av_profile_order": [
+      "safety_oriented",
+      "balanced",
+      "efficiency_oriented"
+    ],
+    "belief_id_template": "{run_id}__B{epoch:02d}",
+    "delay_order_s": [
+      0.75,
+      1.25,
+      1.5
+    ],
+    "design_variant": "baseline",
+    "expected_pilot_run_count": 5400,
+    "expected_run_count": 54000,
+    "hv_profile_order": [
+      "cautious",
+      "moderate",
+      "aggressive"
+    ],
+    "information_condition_order": [
+      "CI",
+      "OL",
+      "FB",
+      "BU"
+    ],
+    "pilot_scenario_count": 50,
+    "run_id_template": "{scenario_id}__{av_profile}__{true_latent_state_id}__{information_condition}",
+    "scenario_bank_id": "baseline_lhs_500_seed_2026_v1",
+    "scenario_count": 500
+  },
+  "hv_actions": {
+    "H1": {
+      "label": "yield",
+      "post_pulse_acceleration_mps2": 0.0,
+      "pre_onset_acceleration_mps2": 0.0,
+      "pulse_acceleration_source": "model.hv_yield_acceleration_mps2"
+    },
+    "H2": {
+      "acceleration_source": "model.hv_maintain_acceleration_mps2",
+      "label": "maintain"
+    },
+    "H3": {
+      "label": "block",
+      "post_pulse_acceleration_mps2": 0.0,
+      "pre_onset_acceleration_mps2": 0.0,
+      "pulse_acceleration_source": "model.hv_block_acceleration_mps2"
+    },
+    "order": [
+      "H1",
+      "H2",
+      "H3"
+    ]
+  },
+  "hv_profiles": {
+    "aggressive": {
+      "weights": {
+        "control_cost": 0.1,
+        "position": 0.35,
+        "safety": 0.2,
+        "speed": 0.35
+      }
+    },
+    "cautious": {
+      "weights": {
+        "control_cost": 0.2,
+        "position": 0.1,
+        "safety": 0.5,
+        "speed": 0.2
+      }
+    },
+    "moderate": {
+      "weights": {
+        "control_cost": 0.15,
+        "position": 0.2,
+        "safety": 0.35,
+        "speed": 0.3
+      }
+    }
+  },
+  "information_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "latent_states": [
+    {
+      "hv_profile": "cautious",
+      "nominal_delay_s": 0.75,
+      "state_id": "cautious__0.75"
+    },
+    {
+      "hv_profile": "cautious",
+      "nominal_delay_s": 1.25,
+      "state_id": "cautious__1.25"
+    },
+    {
+      "hv_profile": "cautious",
+      "nominal_delay_s": 1.5,
+      "state_id": "cautious__1.50"
+    },
+    {
+      "hv_profile": "moderate",
+      "nominal_delay_s": 0.75,
+      "state_id": "moderate__0.75"
+    },
+    {
+      "hv_profile": "moderate",
+      "nominal_delay_s": 1.25,
+      "state_id": "moderate__1.25"
+    },
+    {
+      "hv_profile": "moderate",
+      "nominal_delay_s": 1.5,
+      "state_id": "moderate__1.50"
+    },
+    {
+      "hv_profile": "aggressive",
+      "nominal_delay_s": 0.75,
+      "state_id": "aggressive__0.75"
+    },
+    {
+      "hv_profile": "aggressive",
+      "nominal_delay_s": 1.25,
+      "state_id": "aggressive__1.25"
+    },
+    {
+      "hv_profile": "aggressive",
+      "nominal_delay_s": 1.5,
+      "state_id": "aggressive__1.50"
+    }
+  ],
+  "lhs": {
+    "bounds": {
+      "closing_speed_initial_mps": [
+        -3.0,
+        3.0
+      ],
+      "safety_margin_initial_m": [
+        -15.0,
+        15.0
+      ],
+      "v_a_initial_mps": [
+        22.0,
+        30.0
+      ]
+    },
+    "d": 3,
+    "dimension_order": [
+      "v_a_initial_mps",
+      "closing_speed_initial_mps",
+      "safety_margin_initial_m"
+    ],
+    "implementation": "scipy.stats.qmc.LatinHypercube",
+    "mapping": "lower_plus_u_times_upper_minus_lower",
+    "optimization": null,
+    "preserve_generated_row_order": true,
+    "rng_constructor": "numpy.random.default_rng",
+    "scenario_id_prefix": "SCN",
+    "scenario_id_start": 1,
+    "scenario_id_width": 4,
+    "scramble": true,
+    "strength": 1
+  },
+  "master_seed": 2026,
+  "model": {
+    "av_adjust_acceleration_mps2": 1.0,
+    "closing_speed_definition": "v_h_minus_v_a",
+    "conflict_definition": "non_positive_rear_gap_during_exposure",
+    "conflict_termination": "first_non_positive_gap_during_exposure",
+    "dynamics": "one_dimensional_constant_acceleration",
+    "gap_definition": "x_a_minus_x_h_minus_vehicle_length",
+    "hv_block_acceleration_mps2": 1.0,
+    "hv_maintain_acceleration_mps2": 0.0,
+    "hv_yield_acceleration_mps2": -2.0,
+    "initial_hv_position_m": 0.0,
+    "kinematic_update": "effective_acceleration_then_exact_step",
+    "maximum_speed_mps": 33.3,
+    "minimum_speed_mps": 0.0,
+    "rear_time_headway_s": 1.5,
+    "required_gap_definition": "standstill_spacing_plus_headway_times_v_h",
+    "standstill_spacing_m": 2.0,
+    "vehicle_length_m": 4.5
+  },
+  "model_version": "1.0.0",
+  "outcomes": {
+    "closing_exposure_requires": [
+      "exposure",
+      "positive_gap",
+      "positive_closing_speed"
+    ],
+    "completion_definition": "merge_completed_by_terminal_evaluation",
+    "conflict_comparison": "exposure_gap_less_than_or_equal_to_zero",
+    "critical_ttc_comparison": "strictly_less_than_threshold",
+    "final_deferral_definition": "no_merge_initiation_by_waiting_horizon_boundary",
+    "harm_definition": "not_adverse_under_FB_and_adverse_under_BU",
+    "margin_violation_comparison": "minimum_exposure_margin_strictly_less_than_zero",
+    "mitigation_definition": "adverse_under_FB_and_not_under_BU",
+    "no_closing_ttc_value": "missing",
+    "no_exposure_continuous_values": "missing",
+    "no_exposure_event_values": 0,
+    "prediction_error_definition": "posterior_modal_response_differs_from_true_state_induced_response",
+    "temporary_wait_definition": "executed_premerge_epochs_selecting_A3",
+    "ttc_definition": "rear_gap_divided_by_positive_closing_speed",
+    "ttc_threshold_s": 1.5
+  },
+  "output_format_version": "1.0.0",
+  "output_tables": {
+    "beliefs": {
+      "columns": [
+        "run_id",
+        "decision_epoch",
+        "decision_time_s",
+        "latent_state_id",
+        "hv_profile",
+        "delay_nominal_s",
+        "delay_implemented_s",
+        "prior_probability",
+        "log_likelihood",
+        "posterior_probability",
+        "true_state",
+        "posterior_safe_probability_selected",
+        "predicted_hv_response",
+        "modal_hv_response",
+        "observation_interval_start_s",
+        "observation_interval_end_s",
+        "true_interval_mean_mps2",
+        "predicted_interval_acceleration_mps2",
+        "observed_interval_acceleration_mps2",
+        "noise_draw_mps2",
+        "observation_noise_sigma_mps2",
+        "mismatch_type",
+        "posterior_entropy_nats",
+        "modal_state_indicator",
+        "update_opportunity",
+        "terminal_only",
+        "belief_id"
+      ],
+      "compression": "none",
+      "filename": "beliefs.csv",
+      "foreign_keys": [
+        "run_id->game_instances.run_id"
+      ],
+      "primary_key": [
+        "run_id",
+        "decision_epoch",
+        "latent_state_id"
+      ],
+      "row_sort": [
+        "run_id",
+        "decision_epoch",
+        "latent_state_id"
+      ]
+    },
+    "decisions": {
+      "columns": [
+        "run_id",
+        "decision_epoch",
+        "decision_time_s",
+        "information_condition",
+        "x_a_m",
+        "v_a_mps",
+        "x_h_m",
+        "v_h_mps",
+        "rear_gap_m",
+        "closing_speed_mps",
+        "required_gap_m",
+        "safety_margin_m",
+        "belief_id",
+        "belief_updated",
+        "update_opportunity",
+        "feasible_actions",
+        "selected_av_action",
+        "selected_trigger_time_s",
+        "posterior_safe_probability",
+        "selected_expected_utility",
+        "predicted_hv_response",
+        "realised_hv_response",
+        "prediction_error",
+        "merge_initiated",
+        "execution_end_time_s",
+        "execution_status"
+      ],
+      "compression": "none",
+      "filename": "decisions.csv",
+      "foreign_keys": [
+        "run_id->game_instances.run_id"
+      ],
+      "primary_key": [
+        "run_id",
+        "decision_epoch"
+      ],
+      "row_sort": [
+        "run_id",
+        "decision_epoch"
+      ]
+    },
+    "dictionary": {
+      "columns": [
+        "table",
+        "variable",
+        "definition",
+        "unit",
+        "data_type",
+        "allowed_values",
+        "role",
+        "missing_value_rule",
+        "methodology_source"
+      ],
+      "compression": "none",
+      "filename": "dictionary.csv",
+      "foreign_keys": [],
+      "primary_key": [
+        "table",
+        "variable"
+      ],
+      "row_sort": [
+        "table",
+        "variable"
+      ]
+    },
+    "game_instances": {
+      "columns": [
+        "run_id",
+        "scenario_id",
+        "av_profile",
+        "true_hv_profile",
+        "true_delay_nominal_s",
+        "true_delay_implemented_s",
+        "true_latent_state_id",
+        "information_condition",
+        "master_seed",
+        "final_av_action",
+        "final_trigger_time_s",
+        "realised_hv_response",
+        "merge_initiated",
+        "merge_completed",
+        "final_deferral",
+        "temporary_wait_count",
+        "initiation_time_s",
+        "completion_time_s",
+        "waiting_time_s",
+        "evaluation_end_time_s",
+        "exposure_present",
+        "closing_exposure",
+        "min_margin_m",
+        "margin_violation",
+        "min_gap_m",
+        "min_ttc_s",
+        "critical_ttc",
+        "conflict",
+        "delta_v_a_mps",
+        "av_control_effort_m2_s3",
+        "hv_control_effort_m2_s3",
+        "prediction_error_any",
+        "prediction_opportunity",
+        "terminal_true_state_probability",
+        "terminal_entropy_nats",
+        "terminal_belief_epoch",
+        "update_opportunities",
+        "decision_count",
+        "trajectory_step_count",
+        "run_status"
+      ],
+      "compression": "none",
+      "filename": "game_instances.csv",
+      "foreign_keys": [
+        "scenario_id->scenarios.scenario_id"
+      ],
+      "primary_key": [
+        "run_id"
+      ],
+      "row_sort": [
+        "scenario_id",
+        "av_profile",
+        "true_latent_state_id",
+        "information_condition"
+      ]
+    },
+    "policy_pairs": {
+      "columns": [
+        "run_id",
+        "decision_epoch",
+        "candidate_av_action",
+        "candidate_trigger_index",
+        "candidate_trigger_time_s",
+        "latent_state_id",
+        "hv_profile",
+        "delay_nominal_s",
+        "hv_best_response",
+        "used_conflict_fallback",
+        "merge_initiated",
+        "merge_completed",
+        "min_predicted_margin_m",
+        "min_predicted_gap_m",
+        "posterior_state_probability",
+        "state_safe",
+        "posterior_safe_probability",
+        "feasible_merge",
+        "av_safety_score",
+        "av_efficiency_score",
+        "av_control_effort_raw",
+        "av_control_effort_score",
+        "av_utility_state",
+        "av_expected_utility",
+        "hv_safety_score",
+        "hv_speed_score",
+        "hv_position_score",
+        "hv_control_effort_raw",
+        "hv_control_effort_score",
+        "hv_utility",
+        "candidate_terminal_status",
+        "selected_candidate",
+        "leader_tie_break_rank"
+      ],
+      "compression": "gzip",
+      "filename": "policy_pairs.csv.gz",
+      "foreign_keys": [
+        "run_id->game_instances.run_id"
+      ],
+      "primary_key": [
+        "run_id",
+        "decision_epoch",
+        "candidate_av_action",
+        "candidate_trigger_time_s",
+        "latent_state_id"
+      ],
+      "row_sort": [
+        "run_id",
+        "decision_epoch",
+        "candidate_av_action",
+        "candidate_trigger_time_s",
+        "latent_state_id"
+      ]
+    },
+    "scenarios": {
+      "columns": [
+        "scenario_id",
+        "scenario_bank_id",
+        "design_variant",
+        "master_seed",
+        "lhs_row_index",
+        "lhs_u_v_a",
+        "lhs_u_closing_speed",
+        "lhs_u_safety_margin",
+        "v_a_initial_mps",
+        "closing_speed_initial_mps",
+        "safety_margin_initial_m",
+        "v_h_initial_mps",
+        "required_gap_initial_m",
+        "rear_gap_initial_m",
+        "x_h_initial_m",
+        "x_a_initial_m",
+        "vehicle_length_m"
+      ],
+      "compression": "none",
+      "filename": "scenarios.csv",
+      "foreign_keys": [],
+      "primary_key": [
+        "scenario_id"
+      ],
+      "row_sort": [
+        "scenario_id"
+      ]
+    },
+    "trajectories": {
+      "columns": [
+        "run_id",
+        "step_index",
+        "time_s",
+        "decision_epoch",
+        "phase",
+        "merge_initiated",
+        "exposure",
+        "x_a_m",
+        "v_a_mps",
+        "a_a_requested_mps2",
+        "a_a_effective_mps2",
+        "x_h_m",
+        "v_h_mps",
+        "a_h_requested_mps2",
+        "a_h_effective_mps2",
+        "rear_gap_m",
+        "closing_speed_mps",
+        "required_gap_m",
+        "safety_margin_m",
+        "ttc_s",
+        "terminal_reason"
+      ],
+      "compression": "gzip",
+      "filename": "trajectories.csv.gz",
+      "foreign_keys": [
+        "run_id->game_instances.run_id"
+      ],
+      "primary_key": [
+        "run_id",
+        "step_index"
+      ],
+      "row_sort": [
+        "run_id",
+        "step_index"
+      ]
+    }
+  },
+  "schema_version": "1.0.0",
+  "serialization": {
+    "boolean_format": "0_or_1",
+    "content_hash": "sha256_of_canonical_uncompressed_bytes",
+    "delimiter": ",",
+    "encoding": "utf-8",
+    "file_hash": "sha256_of_written_file_bytes",
+    "float_format": ".12g",
+    "gzip": {
+      "compresslevel": 6,
+      "mtime": 0,
+      "original_filename": "",
+      "single_stream": true
+    },
+    "json_allow_nan": false,
+    "json_indent": 2,
+    "json_sort_keys": true,
+    "missing_value": "",
+    "newline": "LF",
+    "quoting": "minimal",
+    "volatile_files_excluded_from_byte_identity": [
+      "run_metadata.json",
+      "production_run.log"
+    ]
+  },
+  "software": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "python": "3.12.13",
+    "scipy": "1.18.0"
+  },
+  "solver": {
+    "a2_lookahead_s": 8.7,
+    "a2_trigger_selection": "earliest_posterior_safe_trigger",
+    "candidate_rollout_uses_same_dynamics_as_execution": true,
+    "candidate_trigger_grid": "future_decision_epochs_only",
+    "conflict_fallback": "evaluate_all_dynamically_admissible_responses",
+    "follower_dynamic_response_order": [
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "follower_evaluated_set": "conflict_free_if_nonempty_else_dynamically_admissible",
+    "follower_tie_break": [
+      "lower_control_effort",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "leader_tie_break": [
+      "higher_safety_score",
+      "lower_control_effort",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "merge_margin_feasible_threshold_m": 0.0,
+    "post_initiation_replanning": false,
+    "utility_tie_tolerance": 1e-09,
+    "waiting_always_feasible": true
+  },
+  "timing": {
+    "commit_on_merge_initiation": true,
+    "decision_interval_s": 0.5,
+    "executable_decision_epochs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exposure_end_boundary": "inclusive",
+    "global_response_clock_origin_s": 0.0,
+    "integration_step_s": 0.1,
+    "lateral_transition_s": 6.7,
+    "maximum_horizon_s": 11.7,
+    "observation_interval_boundary": "left_closed_right_open",
+    "post_merge_buffer_s": 2.0,
+    "response_delay_quantisation": "first_integration_instant_at_or_after_nominal",
+    "response_pulse_s": 2.0,
+    "terminal_belief_epoch": 6,
+    "waiting_horizon_s": 3.0
+  },
+  "utility": {
+    "av_control_effort_bounds_m2_s3": [
+      0.0,
+      3.0
+    ],
+    "candidate_accrued_effort_treatment": "excluded_as_common_at_current_epoch",
+    "candidate_effort_window": "current_epoch_to_candidate_terminal",
+    "control_effort_definition": "left_sum_squared_effective_acceleration_times_dt",
+    "efficiency_completion_time_reference": "global_run_time",
+    "hv_control_effort_bounds_m2_s3": [
+      0.0,
+      8.0
+    ],
+    "hv_final_speed_change_bounds_mps": [
+      -4.0,
+      2.0
+    ],
+    "hv_position_change_bounds_m": [
+      -30.0,
+      30.0
+    ],
+    "hv_position_change_definition": "terminal_relative_position_minus_initial_relative_position",
+    "hv_relative_position_definition": "x_h_minus_x_a",
+    "minimum_completed_merge_efficiency": 0.3,
+    "normalisation": "clip_linear_to_unit_interval",
+    "outside_exposure_safety_score": 1.0,
+    "realised_effort_window": "run_start_to_realised_terminal",
+    "safety_margin_bounds_m": [
+      0.0,
+      30.0
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+metric,metric_label,contrast_id,contrast_label,overall_difference_pp,scenario_q05_pp,scenario_q25_pp,scenario_q75_pp,scenario_q95_pp,matched_run_pairs,scenario_count
+merge_completed,Merge completion,BU_minus_FB,BU - FB,0.06666666666666667,0.0,0.0,0.0,0.0,13500,500
+merge_completed,Merge completion,FB_minus_OL,FB - OL,0.014814814814814815,0.0,0.0,0.0,0.0,13500,500
+merge_completed,Merge completion,CI_minus_BU,CI - BU,3.6444444444444444,0.0,0.0,0.9259259259259259,22.22222222222222,13500,500
+final_deferral,Final deferral,BU_minus_FB,BU - FB,-0.06666666666666667,0.0,0.0,0.0,0.0,13500,500
+final_deferral,Final deferral,FB_minus_OL,FB - OL,-0.014814814814814815,0.0,0.0,0.0,0.0,13500,500
+final_deferral,Final deferral,CI_minus_BU,CI - BU,-3.6444444444444444,-22.22222222222222,-0.9259259259259259,0.0,0.0,13500,500
+margin_violation,Rear-margin violation,BU_minus_FB,BU - FB,-0.022222222222222223,0.0,0.0,0.0,0.0,13500,500
+margin_violation,Rear-margin violation,FB_minus_OL,FB - OL,-0.007407407407407408,0.0,0.0,0.0,0.0,13500,500
+margin_violation,Rear-margin violation,CI_minus_BU,CI - BU,-0.08148148148148149,0.0,0.0,0.0,0.0,13500,500

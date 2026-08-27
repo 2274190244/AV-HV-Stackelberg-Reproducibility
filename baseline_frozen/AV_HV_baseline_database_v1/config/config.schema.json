@@ -1,0 +1,486 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/av-hv-baseline/config.schema.json",
+  "title": "AV-HV baseline simulation configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "model_version", "output_format_version", "config_status", "master_seed",
+    "software", "experiment", "lhs", "timing", "model", "av_actions", "hv_actions",
+    "av_profiles", "hv_profiles", "latent_states", "belief", "utility", "solver",
+    "information_conditions", "condition_rules", "outcomes", "serialization", "output_tables"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "model_version": {"type": "string"},
+    "output_format_version": {"type": "string"},
+    "config_status": {"type": "string", "enum": ["candidate", "pilot", "frozen"]},
+    "master_seed": {"type": "integer", "minimum": 0},
+    "software": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["python", "numpy", "scipy", "pandas", "matplotlib"],
+      "properties": {
+        "python": {"type": "string"},
+        "numpy": {"type": "string"},
+        "scipy": {"type": "string"},
+        "pandas": {"type": "string"},
+        "matplotlib": {"type": "string"}
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "design_variant", "scenario_bank_id", "scenario_count", "pilot_scenario_count",
+        "av_profile_order", "hv_profile_order", "delay_order_s", "information_condition_order",
+        "run_id_template", "belief_id_template", "expected_run_count", "expected_pilot_run_count"
+      ],
+      "properties": {
+        "design_variant": {"type": "string"},
+        "scenario_bank_id": {"type": "string"},
+        "scenario_count": {"type": "integer", "minimum": 1},
+        "pilot_scenario_count": {"type": "integer", "minimum": 1},
+        "av_profile_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "hv_profile_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "delay_order_s": {"$ref": "#/$defs/positiveNumberArray"},
+        "information_condition_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "run_id_template": {"type": "string"},
+        "belief_id_template": {"type": "string"},
+        "expected_run_count": {"type": "integer", "minimum": 1},
+        "expected_pilot_run_count": {"type": "integer", "minimum": 1}
+      }
+    },
+    "lhs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "implementation", "rng_constructor", "d", "scramble", "strength", "optimization",
+        "dimension_order", "bounds", "mapping", "preserve_generated_row_order",
+        "scenario_id_prefix", "scenario_id_width", "scenario_id_start"
+      ],
+      "properties": {
+        "implementation": {"type": "string"},
+        "rng_constructor": {"type": "string"},
+        "d": {"type": "integer", "const": 3},
+        "scramble": {"type": "boolean"},
+        "strength": {"type": "integer", "enum": [1, 2]},
+        "optimization": {"type": ["string", "null"]},
+        "dimension_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "bounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["v_a_initial_mps", "closing_speed_initial_mps", "safety_margin_initial_m"],
+          "properties": {
+            "v_a_initial_mps": {"$ref": "#/$defs/numberPair"},
+            "closing_speed_initial_mps": {"$ref": "#/$defs/numberPair"},
+            "safety_margin_initial_m": {"$ref": "#/$defs/numberPair"}
+          }
+        },
+        "mapping": {"type": "string"},
+        "preserve_generated_row_order": {"type": "boolean"},
+        "scenario_id_prefix": {"type": "string", "minLength": 1},
+        "scenario_id_width": {"type": "integer", "minimum": 1},
+        "scenario_id_start": {"type": "integer", "minimum": 0}
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "integration_step_s", "decision_interval_s", "waiting_horizon_s", "lateral_transition_s",
+        "response_pulse_s", "post_merge_buffer_s", "maximum_horizon_s",
+        "executable_decision_epochs", "terminal_belief_epoch", "global_response_clock_origin_s",
+        "response_delay_quantisation", "observation_interval_boundary", "exposure_end_boundary",
+        "commit_on_merge_initiation"
+      ],
+      "properties": {
+        "integration_step_s": {"type": "number", "exclusiveMinimum": 0},
+        "decision_interval_s": {"type": "number", "exclusiveMinimum": 0},
+        "waiting_horizon_s": {"type": "number", "exclusiveMinimum": 0},
+        "lateral_transition_s": {"type": "number", "exclusiveMinimum": 0},
+        "response_pulse_s": {"type": "number", "exclusiveMinimum": 0},
+        "post_merge_buffer_s": {"type": "number", "minimum": 0},
+        "maximum_horizon_s": {"type": "number", "exclusiveMinimum": 0},
+        "executable_decision_epochs": {"$ref": "#/$defs/nonnegativeIntegerArray"},
+        "terminal_belief_epoch": {"type": "integer", "minimum": 1},
+        "global_response_clock_origin_s": {"type": "number", "minimum": 0},
+        "response_delay_quantisation": {"type": "string"},
+        "observation_interval_boundary": {"type": "string"},
+        "exposure_end_boundary": {"type": "string"},
+        "commit_on_merge_initiation": {"type": "boolean"}
+      }
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dynamics", "kinematic_update", "vehicle_length_m", "standstill_spacing_m",
+        "rear_time_headway_s", "minimum_speed_mps", "maximum_speed_mps",
+        "av_adjust_acceleration_mps2", "hv_yield_acceleration_mps2",
+        "hv_maintain_acceleration_mps2", "hv_block_acceleration_mps2",
+        "initial_hv_position_m", "gap_definition", "closing_speed_definition",
+        "required_gap_definition", "conflict_definition", "conflict_termination"
+      ],
+      "properties": {
+        "dynamics": {"type": "string"},
+        "kinematic_update": {"type": "string"},
+        "vehicle_length_m": {"type": "number", "exclusiveMinimum": 0},
+        "standstill_spacing_m": {"type": "number", "minimum": 0},
+        "rear_time_headway_s": {"type": "number", "minimum": 0},
+        "minimum_speed_mps": {"type": "number", "minimum": 0},
+        "maximum_speed_mps": {"type": "number", "exclusiveMinimum": 0},
+        "av_adjust_acceleration_mps2": {"type": "number"},
+        "hv_yield_acceleration_mps2": {"type": "number"},
+        "hv_maintain_acceleration_mps2": {"type": "number"},
+        "hv_block_acceleration_mps2": {"type": "number"},
+        "initial_hv_position_m": {"type": "number"},
+        "gap_definition": {"type": "string"},
+        "closing_speed_definition": {"type": "string"},
+        "required_gap_definition": {"type": "string"},
+        "conflict_definition": {"type": "string"},
+        "conflict_termination": {"type": "string"}
+      }
+    },
+    "av_actions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order", "A1", "A2", "A3"],
+      "properties": {
+        "order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "A1": {
+          "type": "object", "additionalProperties": false,
+          "required": ["label", "pre_trigger_acceleration_mps2", "post_trigger_acceleration_mps2", "trigger_rule"],
+          "properties": {
+            "label": {"type": "string"},
+            "pre_trigger_acceleration_mps2": {"type": "number"},
+            "post_trigger_acceleration_mps2": {"type": "number"},
+            "trigger_rule": {"type": "string"}
+          }
+        },
+        "A2": {
+          "type": "object", "additionalProperties": false,
+          "required": [
+            "label", "pre_trigger_acceleration_source", "post_trigger_acceleration_mps2", "trigger_rule",
+            "no_trigger_rollout", "no_trigger_completion_benefit", "no_trigger_feasible_merge"
+          ],
+          "properties": {
+            "label": {"type": "string"},
+            "pre_trigger_acceleration_source": {"type": "string"},
+            "post_trigger_acceleration_mps2": {"type": "number"},
+            "trigger_rule": {"type": "string"},
+            "no_trigger_rollout": {"type": "string"},
+            "no_trigger_completion_benefit": {"type": "boolean"},
+            "no_trigger_feasible_merge": {"type": "boolean"}
+          }
+        },
+        "A3": {
+          "type": "object", "additionalProperties": false,
+          "required": ["label", "acceleration_mps2", "feedback_execution", "open_loop_execution"],
+          "properties": {
+            "label": {"type": "string"},
+            "acceleration_mps2": {"type": "number"},
+            "feedback_execution": {"type": "string"},
+            "open_loop_execution": {"type": "string"}
+          }
+        }
+      }
+    },
+    "hv_actions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order", "H1", "H2", "H3"],
+      "properties": {
+        "order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "H1": {"$ref": "#/$defs/pulsedHvAction"},
+        "H2": {
+          "type": "object", "additionalProperties": false,
+          "required": ["label", "acceleration_source"],
+          "properties": {
+            "label": {"type": "string"},
+            "acceleration_source": {"type": "string"}
+          }
+        },
+        "H3": {"$ref": "#/$defs/pulsedHvAction"}
+      }
+    },
+    "av_profiles": {
+      "type": "object", "additionalProperties": false,
+      "required": ["safety_oriented", "balanced", "efficiency_oriented"],
+      "properties": {
+        "safety_oriented": {"$ref": "#/$defs/avProfile"},
+        "balanced": {"$ref": "#/$defs/avProfile"},
+        "efficiency_oriented": {"$ref": "#/$defs/avProfile"}
+      }
+    },
+    "hv_profiles": {
+      "type": "object", "additionalProperties": false,
+      "required": ["cautious", "moderate", "aggressive"],
+      "properties": {
+        "cautious": {"$ref": "#/$defs/hvProfile"},
+        "moderate": {"$ref": "#/$defs/hvProfile"},
+        "aggressive": {"$ref": "#/$defs/hvProfile"}
+      }
+    },
+    "latent_states": {
+      "type": "array", "minItems": 9, "maxItems": 9,
+      "items": {"$ref": "#/$defs/latentState"}
+    },
+    "belief": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "state_order", "prior_anchor_state_id", "prior_probabilities", "likelihood_scale_mps2",
+        "likelihood_observation", "likelihood_error", "normalisation", "safe_probability_threshold",
+        "safe_threshold_comparison", "modal_response_method", "modal_response_tie_order",
+        "update_before_executable_epochs", "terminal_update_epoch", "terminal_update_creates_decision",
+        "update_after_merge_initiation", "ci_representation", "ol_representation",
+        "fb_representation", "bu_representation"
+      ],
+      "properties": {
+        "state_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "prior_anchor_state_id": {"type": "string"},
+        "prior_probabilities": {
+          "type": "array", "minItems": 9, "maxItems": 9,
+          "items": {"type": "number", "minimum": 0, "maximum": 1}
+        },
+        "likelihood_scale_mps2": {"type": "number", "exclusiveMinimum": 0},
+        "likelihood_observation": {"type": "string"},
+        "likelihood_error": {"type": "string"},
+        "normalisation": {"type": "string"},
+        "safe_probability_threshold": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+        "safe_threshold_comparison": {"type": "string"},
+        "modal_response_method": {"type": "string"},
+        "modal_response_tie_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "update_before_executable_epochs": {"$ref": "#/$defs/nonnegativeIntegerArray"},
+        "terminal_update_epoch": {"type": "integer", "minimum": 1},
+        "terminal_update_creates_decision": {"type": "boolean"},
+        "update_after_merge_initiation": {"type": "boolean"},
+        "ci_representation": {"type": "string"},
+        "ol_representation": {"type": "string"},
+        "fb_representation": {"type": "string"},
+        "bu_representation": {"type": "string"}
+      }
+    },
+    "utility": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "normalisation", "safety_margin_bounds_m", "outside_exposure_safety_score",
+        "minimum_completed_merge_efficiency", "av_control_effort_bounds_m2_s3",
+        "hv_control_effort_bounds_m2_s3", "hv_final_speed_change_bounds_mps",
+        "hv_position_change_bounds_m", "hv_relative_position_definition",
+        "hv_position_change_definition", "control_effort_definition", "candidate_effort_window",
+        "realised_effort_window", "efficiency_completion_time_reference", "candidate_accrued_effort_treatment"
+      ],
+      "properties": {
+        "normalisation": {"type": "string"},
+        "safety_margin_bounds_m": {"$ref": "#/$defs/numberPair"},
+        "outside_exposure_safety_score": {"type": "number", "minimum": 0, "maximum": 1},
+        "minimum_completed_merge_efficiency": {"type": "number", "minimum": 0, "maximum": 1},
+        "av_control_effort_bounds_m2_s3": {"$ref": "#/$defs/numberPair"},
+        "hv_control_effort_bounds_m2_s3": {"$ref": "#/$defs/numberPair"},
+        "hv_final_speed_change_bounds_mps": {"$ref": "#/$defs/numberPair"},
+        "hv_position_change_bounds_m": {"$ref": "#/$defs/numberPair"},
+        "hv_relative_position_definition": {"type": "string"},
+        "hv_position_change_definition": {"type": "string"},
+        "control_effort_definition": {"type": "string"},
+        "candidate_effort_window": {"type": "string"},
+        "realised_effort_window": {"type": "string"},
+        "efficiency_completion_time_reference": {"type": "string"},
+        "candidate_accrued_effort_treatment": {"type": "string"}
+      }
+    },
+    "solver": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "candidate_trigger_grid", "a2_trigger_selection", "a2_lookahead_s",
+        "merge_margin_feasible_threshold_m", "waiting_always_feasible",
+        "follower_dynamic_response_order", "follower_evaluated_set", "conflict_fallback",
+        "utility_tie_tolerance", "follower_tie_break", "leader_tie_break",
+        "post_initiation_replanning", "candidate_rollout_uses_same_dynamics_as_execution"
+      ],
+      "properties": {
+        "candidate_trigger_grid": {"type": "string"},
+        "a2_trigger_selection": {"type": "string"},
+        "a2_lookahead_s": {"type": "number", "exclusiveMinimum": 0},
+        "merge_margin_feasible_threshold_m": {"type": "number"},
+        "waiting_always_feasible": {"type": "boolean"},
+        "follower_dynamic_response_order": {"$ref": "#/$defs/nonemptyStringArray"},
+        "follower_evaluated_set": {"type": "string"},
+        "conflict_fallback": {"type": "string"},
+        "utility_tie_tolerance": {"type": "number", "minimum": 0},
+        "follower_tie_break": {"$ref": "#/$defs/nonemptyStringArray"},
+        "leader_tie_break": {"$ref": "#/$defs/nonemptyStringArray"},
+        "post_initiation_replanning": {"type": "boolean"},
+        "candidate_rollout_uses_same_dynamics_as_execution": {"type": "boolean"}
+      }
+    },
+    "information_conditions": {"$ref": "#/$defs/nonemptyStringArray"},
+    "condition_rules": {
+      "type": "object", "additionalProperties": false,
+      "required": ["CI", "OL", "FB", "BU"],
+      "properties": {
+        "CI": {"$ref": "#/$defs/conditionRule"},
+        "OL": {"$ref": "#/$defs/conditionRule"},
+        "FB": {"$ref": "#/$defs/conditionRule"},
+        "BU": {"$ref": "#/$defs/conditionRule"}
+      }
+    },
+    "outcomes": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "ttc_threshold_s", "ttc_definition", "closing_exposure_requires", "critical_ttc_comparison",
+        "margin_violation_comparison", "conflict_comparison", "completion_definition",
+        "final_deferral_definition", "temporary_wait_definition", "prediction_error_definition",
+        "no_exposure_continuous_values", "no_exposure_event_values", "no_closing_ttc_value",
+        "mitigation_definition", "harm_definition"
+      ],
+      "properties": {
+        "ttc_threshold_s": {"type": "number", "exclusiveMinimum": 0},
+        "ttc_definition": {"type": "string"},
+        "closing_exposure_requires": {"$ref": "#/$defs/nonemptyStringArray"},
+        "critical_ttc_comparison": {"type": "string"},
+        "margin_violation_comparison": {"type": "string"},
+        "conflict_comparison": {"type": "string"},
+        "completion_definition": {"type": "string"},
+        "final_deferral_definition": {"type": "string"},
+        "temporary_wait_definition": {"type": "string"},
+        "prediction_error_definition": {"type": "string"},
+        "no_exposure_continuous_values": {"type": "string"},
+        "no_exposure_event_values": {"type": "integer", "enum": [0, 1]},
+        "no_closing_ttc_value": {"type": "string"},
+        "mitigation_definition": {"type": "string"},
+        "harm_definition": {"type": "string"}
+      }
+    },
+    "serialization": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "encoding", "newline", "delimiter", "quoting", "float_format", "missing_value",
+        "boolean_format", "json_sort_keys", "json_indent", "json_allow_nan", "gzip",
+        "content_hash", "file_hash", "volatile_files_excluded_from_byte_identity"
+      ],
+      "properties": {
+        "encoding": {"type": "string"},
+        "newline": {"type": "string"},
+        "delimiter": {"type": "string", "minLength": 1, "maxLength": 1},
+        "quoting": {"type": "string"},
+        "float_format": {"type": "string"},
+        "missing_value": {"type": "string"},
+        "boolean_format": {"type": "string"},
+        "json_sort_keys": {"type": "boolean"},
+        "json_indent": {"type": "integer", "minimum": 0},
+        "json_allow_nan": {"type": "boolean"},
+        "gzip": {
+          "type": "object", "additionalProperties": false,
+          "required": ["compresslevel", "mtime", "original_filename", "single_stream"],
+          "properties": {
+            "compresslevel": {"type": "integer", "minimum": 0, "maximum": 9},
+            "mtime": {"type": "integer", "minimum": 0},
+            "original_filename": {"type": "string"},
+            "single_stream": {"type": "boolean"}
+          }
+        },
+        "content_hash": {"type": "string"},
+        "file_hash": {"type": "string"},
+        "volatile_files_excluded_from_byte_identity": {"$ref": "#/$defs/nonemptyStringArray"}
+      }
+    },
+    "output_tables": {
+      "type": "object", "additionalProperties": false,
+      "required": ["scenarios", "game_instances", "decisions", "beliefs", "trajectories", "policy_pairs", "dictionary"],
+      "properties": {
+        "scenarios": {"$ref": "#/$defs/tableSpec"},
+        "game_instances": {"$ref": "#/$defs/tableSpec"},
+        "decisions": {"$ref": "#/$defs/tableSpec"},
+        "beliefs": {"$ref": "#/$defs/tableSpec"},
+        "trajectories": {"$ref": "#/$defs/tableSpec"},
+        "policy_pairs": {"$ref": "#/$defs/tableSpec"},
+        "dictionary": {"$ref": "#/$defs/tableSpec"}
+      }
+    }
+  },
+  "$defs": {
+    "nonemptyStringArray": {
+      "type": "array", "minItems": 1, "items": {"type": "string"}
+    },
+    "positiveNumberArray": {
+      "type": "array", "minItems": 1, "items": {"type": "number", "exclusiveMinimum": 0}
+    },
+    "nonnegativeIntegerArray": {
+      "type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 0}
+    },
+    "numberPair": {
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}
+    },
+    "pulsedHvAction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["label", "pre_onset_acceleration_mps2", "pulse_acceleration_source", "post_pulse_acceleration_mps2"],
+      "properties": {
+        "label": {"type": "string"},
+        "pre_onset_acceleration_mps2": {"type": "number"},
+        "pulse_acceleration_source": {"type": "string"},
+        "post_pulse_acceleration_mps2": {"type": "number"}
+      }
+    },
+    "avProfile": {
+      "type": "object", "additionalProperties": false, "required": ["weights"],
+      "properties": {
+        "weights": {
+          "type": "object", "additionalProperties": false,
+          "required": ["safety", "efficiency", "control_cost"],
+          "properties": {
+            "safety": {"type": "number", "minimum": 0, "maximum": 1},
+            "efficiency": {"type": "number", "minimum": 0, "maximum": 1},
+            "control_cost": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        }
+      }
+    },
+    "hvProfile": {
+      "type": "object", "additionalProperties": false, "required": ["weights"],
+      "properties": {
+        "weights": {
+          "type": "object", "additionalProperties": false,
+          "required": ["safety", "speed", "position", "control_cost"],
+          "properties": {
+            "safety": {"type": "number", "minimum": 0, "maximum": 1},
+            "speed": {"type": "number", "minimum": 0, "maximum": 1},
+            "position": {"type": "number", "minimum": 0, "maximum": 1},
+            "control_cost": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        }
+      }
+    },
+    "latentState": {
+      "type": "object", "additionalProperties": false,
+      "required": ["state_id", "hv_profile", "nominal_delay_s"],
+      "properties": {
+        "state_id": {"type": "string"},
+        "hv_profile": {"type": "string", "enum": ["cautious", "moderate", "aggressive"]},
+        "nominal_delay_s": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "conditionRule": {
+      "type": "object", "additionalProperties": false,
+      "required": ["belief_rule", "physical_state_feedback", "resolve_each_premerge_epoch", "freeze_complete_schedule_at_epoch_zero"],
+      "properties": {
+        "belief_rule": {"type": "string"},
+        "physical_state_feedback": {"type": "boolean"},
+        "resolve_each_premerge_epoch": {"type": "boolean"},
+        "freeze_complete_schedule_at_epoch_zero": {"type": "boolean"}
+      }
+    },
+    "tableSpec": {
+      "type": "object", "additionalProperties": false,
+      "required": ["filename", "compression", "primary_key", "foreign_keys", "row_sort", "columns"],
+      "properties": {
+        "filename": {"type": "string"},
+        "compression": {"type": "string", "enum": ["none", "gzip"]},
+        "primary_key": {"$ref": "#/$defs/nonemptyStringArray"},
+        "foreign_keys": {"type": "array", "items": {"type": "string"}},
+        "row_sort": {"$ref": "#/$defs/nonemptyStringArray"},
+        "columns": {"$ref": "#/$defs/nonemptyStringArray"}
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "case_type": "joint_noise_mismatch_stress",
+  "description": "Matched BU case comparing deterministic adverse mismatch with moderate observation noise plus adverse mismatch.",
+  "reference_variant": "mismatch_adverse",
+  "treatment_variant": "joint_noise050_mismatch_adverse",
+  "seed": 1101,
+  "run_ids": [
+    "SCN0063__balanced__cautious__1.50__BU",
+    "SCN0063__balanced__cautious__1.50__BU"
+  ],
+  "eligible_change_count": 35,
+  "directory": "06_joint_noise_mismatch",
+  "reference_seed": 0,
+  "treatment_seed": 1101,
+  "stable_run_keys": [
+    "SCN0063__balanced__cautious__1.50__BU"
+  ],
+  "reextracted": true
+}

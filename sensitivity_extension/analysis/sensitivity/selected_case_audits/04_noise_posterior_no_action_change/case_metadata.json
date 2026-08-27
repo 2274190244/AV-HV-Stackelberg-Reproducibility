@@ -1,0 +1,19 @@
+{
+  "case_type": "noise_changes_posterior_not_action",
+  "description": "Observation noise changes the terminal true-state posterior while final AV action is unchanged.",
+  "reference_variant": "baseline",
+  "treatment_variant": "observation_noise_100",
+  "seed": 1101,
+  "run_ids": [
+    "SCN0376__safety_oriented__cautious__0.75__BU",
+    "SCN0376__safety_oriented__cautious__0.75__BU"
+  ],
+  "posterior_absolute_change": 0.33333308385536164,
+  "directory": "04_noise_posterior_no_action_change",
+  "reference_seed": 0,
+  "treatment_seed": 1101,
+  "stable_run_keys": [
+    "SCN0376__safety_oriented__cautious__0.75__BU"
+  ],
+  "reextracted": true
+}

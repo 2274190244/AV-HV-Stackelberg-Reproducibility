@@ -1,0 +1,6 @@
+check,completion_delta_pp,bu_fb_contrast_delta_pp
+Integration dt 0.05 s,-0.08888888888889,-0.0074074074074074
+Bank 250 exact subset,0.0,0.0
+Bank 1000 full,1.05185185185185,0.0296296296296296
+Narrow scenario range,-3.281481481433339,0.19259259259255918
+Challenging scenario range,-15.148148148099999,-0.0666666666667

@@ -1,0 +1,39 @@
+{
+  "config_overrides": {
+    "belief": {
+      "prior_anchor_state_id": "moderate__1.25",
+      "prior_probabilities": [
+        0.024999999999999994,
+        0.024999999999999994,
+        0.024999999999999994,
+        0.024999999999999994,
+        0.8,
+        0.024999999999999994,
+        0.024999999999999994,
+        0.024999999999999994,
+        0.024999999999999994
+      ]
+    }
+  },
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "belief",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Strongly concentrated neutral prior.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "prior_neutral_concentration_080",
+  "simulate_conditions": [
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "prior_neutral_080"
+}

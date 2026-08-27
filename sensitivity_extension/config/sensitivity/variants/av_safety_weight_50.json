@@ -1,0 +1,35 @@
+{
+  "config_overrides": {
+    "av_profiles": {
+      "safety_oriented": {
+        "weights": {
+          "control_cost": 0.15,
+          "efficiency": 0.35,
+          "safety": 0.5
+        }
+      }
+    }
+  },
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "utility",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "Safety-profile weight diagnostic.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "safety_profile_weight_050",
+  "simulate_conditions": [
+    "CI",
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "av_safety_weight_50"
+}

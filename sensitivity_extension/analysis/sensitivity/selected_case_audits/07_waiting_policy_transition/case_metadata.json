@@ -1,0 +1,18 @@
+{
+  "case_type": "waiting_interaction_policy_transition",
+  "description": "Matched case where the joint waiting-value/safety-threshold setting changes the final policy relative to baseline.",
+  "reference_variant": "baseline",
+  "treatment_variant": "joint_wait_75_threshold_99",
+  "run_ids": [
+    "SCN0006__balanced__cautious__0.75__CI",
+    "SCN0006__balanced__cautious__0.75__CI"
+  ],
+  "eligible_count": 2855,
+  "directory": "07_waiting_policy_transition",
+  "reference_seed": 0,
+  "treatment_seed": 0,
+  "stable_run_keys": [
+    "SCN0001__safety_oriented__cautious__0.75__CI"
+  ],
+  "reextracted": true
+}

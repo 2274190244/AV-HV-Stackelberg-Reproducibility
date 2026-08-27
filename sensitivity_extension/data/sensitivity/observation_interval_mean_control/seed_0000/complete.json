@@ -1,0 +1,66 @@
+{
+  "completed_utc": "2026-08-27T11:09:55.592177+00:00",
+  "condition_counts": {
+    "BU": 13500,
+    "CI": 13500,
+    "FB": 13500,
+    "OL": 13500
+  },
+  "decision_count": 225953,
+  "elapsed_seconds": 535.2249602999946,
+  "execution_seed": 0,
+  "expected_run_count": 54000,
+  "final_action_counts": {
+    "A1": 5814,
+    "A2": 2829,
+    "A3": 45357
+  },
+  "resolved_config_sha256": "853f05bc6fdf43e2383e497ecb97f8b5d7e0aacd21f26e3bda93f4455b8fa7da",
+  "reuse_reference": "baseline",
+  "reused_conditions": [
+    "CI",
+    "OL",
+    "FB"
+  ],
+  "reused_run_count": 40500,
+  "run_count": 54000,
+  "runs_per_second": 100.89215564560536,
+  "scenario_count": 500,
+  "simulated_conditions": [
+    "BU"
+  ],
+  "simulated_run_count": 13500,
+  "simulated_runs_per_second": 25.22303891140134,
+  "status": "PASS",
+  "tables": {
+    "beliefs_bu": {
+      "byte_size": 11830383,
+      "content_sha256": "caf0a25a655a77a94ef3ca85b04d2cdecaf203e02265aa8aafa4feb88444037f",
+      "file_sha256": "57491eb933cdd8749f14b1517c954a5162ae0932526b40e6cf715bc6b98c7b87",
+      "filename": "beliefs_bu.csv.gz",
+      "row_count": 747729
+    },
+    "decisions": {
+      "byte_size": 4231213,
+      "content_sha256": "baaba5c49b5ff7adfe1fb85514a20d95d57e45dbbef19ad0ecc9236b06daf1c1",
+      "file_sha256": "bc140df539e157e5931558931451790702eb9cf1bf83e1b8f813c1ab49301242",
+      "filename": "decisions.csv.gz",
+      "row_count": 225953
+    },
+    "game_instances": {
+      "byte_size": 897425,
+      "content_sha256": "f43ea647d12aae26cf078c9b8e165a69cebf4861c24e2be2c7c5306509f4a309",
+      "file_sha256": "bdb305c6c0a4d6278dc660671c6a7fb620a3c6b198a1f5a49e8ddfc3ff7352af",
+      "filename": "game_instances.csv.gz",
+      "row_count": 54000
+    },
+    "scenarios": {
+      "byte_size": 133551,
+      "content_sha256": "cf5f39720f40d2b2828ba52e050c7af96f48ed1c653095fa951c26160091837d",
+      "file_sha256": "cf5f39720f40d2b2828ba52e050c7af96f48ed1c653095fa951c26160091837d",
+      "filename": "scenarios.csv",
+      "row_count": 500
+    }
+  },
+  "variant_id": "observation_interval_mean_control"
+}

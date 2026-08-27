@@ -1,0 +1,3 @@
+# Selected sensitivity-case audits
+
+Seven pre-specified audit categories are represented. The compact sensitivity archive intentionally omits integration-step trajectories; each case therefore includes a decision-state trajectory extract (positions, speeds, gap and safety margin at executed decision epochs), exact game-instance records, executed decision sequences and BU belief traces where applicable. Full integration-step trajectories can be regenerated with the recorded configuration, seed and run key using the supplied simulator. The authoritative baseline retains its full trajectory table.

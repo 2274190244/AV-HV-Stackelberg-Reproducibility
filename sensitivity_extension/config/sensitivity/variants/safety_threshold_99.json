@@ -1,0 +1,28 @@
+{
+  "config_overrides": {
+    "belief": {
+      "safe_probability_threshold": 0.99
+    }
+  },
+  "execution_model_overrides": {},
+  "execution_seeds": [
+    0
+  ],
+  "group": "safety",
+  "observation_likelihood_mode": "baseline_sequence_sse",
+  "observation_noise_std_mps2": 0.0,
+  "purpose": "More conservative posterior safety screen.",
+  "reuse_reference": "baseline",
+  "scenario_spec": {
+    "bank_id": "baseline_lhs_500_seed_2026_v1",
+    "count": 500,
+    "mode": "baseline_units"
+  },
+  "semantic_label": "safety_threshold_099",
+  "simulate_conditions": [
+    "OL",
+    "FB",
+    "BU"
+  ],
+  "variant_id": "safety_threshold_99"
+}
